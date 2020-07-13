@@ -3,4 +3,4 @@ Within each recording session folder the RGB, IR and Depth videos for each camer
 
 The file struture is depicted in the following figure:
 
-![DMD File Structure](imgs/dmd_file_struct.png)
+![DMD File Structure](docs/imgs/dmd_file_struct.png)
