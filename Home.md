@@ -5,7 +5,7 @@ Here you can find information related to the DMD dataset and the available tools
 ## DMD Info and Download
 Information from the dataset and downloading options are available in the official [DMD website](http://dmd.vicomtech.org/)
 
-## DMD Struct
+## DMD Structure
 The dataset is distributed following a defined file structure. We use this structure in all the different tools used to handle de dataset. For a complete description fo the DMD file struct visit this [page](DMD-file-struct.md)
 
 ## DMD Distraction Actions Annotation
