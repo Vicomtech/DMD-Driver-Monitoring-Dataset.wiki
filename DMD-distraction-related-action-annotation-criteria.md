@@ -59,7 +59,7 @@ To annotate this level, all three streams (**face camera, body camera and hands 
 #### Labels
 If there is a frame where there is an occlusion in one of the cameras, you should label the frame with one of the following labels:
 
-<table>
+<table class="center">
     <thead>
         <tr>
             <th>Key</th>
@@ -71,7 +71,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         <tr>
             <td><kbd>0</kbd></td>
             <td>Face camera occlusion</td>
-            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" height="250"/></td>
+            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" width="360"/></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -101,7 +101,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 
 #### Labels
 
-<table>
+<table class="center">
     <thead>
         <tr>
             <th>Key</th>
@@ -121,6 +121,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
             <td><kbd>1</kbd></td>
             <td>Not Looking at the road</td>
             <td>The driver is not looking at the road elements</td>
+            <td> </td>
         </tr>
     </tbody>
 </table>
@@ -137,20 +138,30 @@ In this level, it is necessary to know whether the driver talking.
 To annotate this level, the **face camera** is primarily used, although the **body camera** can be useful to decide doubtful cases. 
 
 #### Labels
-
-| Key / ID     | Label   | Description | Examples |
-| :---:        | :---    | :---------- | :---------- |   
-| <kbd>0</kbd> | Talking | The driver is moving his/her lips in an action that clearly corresponds to talking | ![talking_example](docs/distraction-samples/talking.gif) |
+<table class="center">
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Talking</td>
+            <td>The driver is moving his/her lips in an action that clearly corresponds to talking</td>
+            <td><img src="docs/distraction-samples/talking.gif" alt="Talking" width="400"/></td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: Put a label only when the driver is talking. 
 
 :warning: **If in the current frame the driver is not talking then leave it without label**. To clear a label press <kbd>.</kbd>
 
-#### Examples
-| Key          | Label     | Examples |
-| :---:        | :---      | :---------- |   
-| <kbd>0</kbd> | Talking   | ![talking_example](docs/distraction-samples/talking.gif) |
 
 ### Level 3: Hands using wheel
 In this level, it is necessary to annotate the driver's involvement of his/her hands in the driving task. This can be confusing, but thinking about the proportion of the interaction of each hand with the steering wheel can be useful.  
