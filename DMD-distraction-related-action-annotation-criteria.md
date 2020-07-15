@@ -51,7 +51,7 @@ Applying automatic annotation interpolation is an *optional operation* which cou
 The following sections describe the criteria to be taken when annotating distraction-related actions in the DMD dataset. 
 
 ### Level 0: Occlusion in cameras
-An occlusion is an event that happens when above **50%-60%** of the **camera view is covered** by the driver's own body or any other object and **the scene is unrecognizable**. Since the dataset contains streams from 3 different cameras and each camera focus on specific parts of the driver (i.e. face, body and hands), special attention should be given to the relevant (objective) part of the driver. This means, for instance, if in the *hands video* the hands and wheel can not be recognized, then there is an occlusion.
+An occlusion is an event that happens when above **50%-60%** of the **camera view is covered** by the driver's own body or any other object and **the scene is not recognizable**. Since the dataset contains streams from 3 different cameras and each camera focus on specific parts of the driver (i.e. face, body and hands), special attention should be given to the relevant (objective) part of the driver. This means, for instance, if in the *hands video* the hands and wheel can not be recognized, then there is an occlusion.
 
 #### Streams used for annotation
 To annotate this level, all three streams (**face camera, body camera and hands camera**) should be considered equally to assign the corresponding labels. 
@@ -59,12 +59,30 @@ To annotate this level, all three streams (**face camera, body camera and hands 
 #### Labels
 If there is a frame where there is an occlusion in one of the cameras, you should label the frame with one of the following labels:
 
-| Key / ID       | Label                    | 
-| :---:          |     :---                 |    
-| <kbd>0</kbd>   | Face camera occlusion    |
-| <kbd>1</kbd>   | Body camera occlusion    |
-| <kbd>2</kbd>   | Hands camera occlusion   |   
-
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Face camera occlusion</td>
+            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" style="height: 100px;"/></td>
+        </tr>
+        <tr>
+            <td><kbd>1</kbd></td>
+            <td>Body camera occlusion</td>
+        </tr>
+        <tr>
+            <td><kbd>2</kbd></td>
+            <td>Hands camera occlusion</td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: It is possible there is some ambiguity when defining if there is an occlusion. Specially in the hands camera, since some actions such as talking to the phone, hair and makeup could occlude part of the scene. However, **if is it is possible to certainly recognize the driver actions then it should not be considered as an occlusion**.
@@ -73,8 +91,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
 
 :warning: **If the current frame has no occlusion in any of the cameras then leave it without label**. To clear a label press <kbd>.</kbd>
 
-#### Examples
-TBC
+
 
 ### Level 1: Gaze on road
 In this level, it is necessary to know whether the driver is putting all his/her visual attention on driving. This can be acquired by identifying if the driver is **looking at the road or related driver zones** (rear mirrors, left/right windows to check for other cars) or not (mobile phone, radio, lap, wheel, behind)
@@ -84,18 +101,15 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 
 #### Labels
 
-| Key / ID       | Label                      | Description                            |
-| :---:          |     :---                   | :----------------                      |
-| <kbd>0</kbd>   | Looking at the road        | :warning: When the driver is looking at the  the front road, rear mirrors, left/right windows  |  
-| <kbd>1</kbd>   | Not Looking at the road    | The driver is not looking at the road elements |
+| Key / ID     | Label                     | Description                            |
+| :---:        | :---                      | :----------------                      |
+| <kbd>0</kbd> | Looking at the road       | :warning: When the driver is looking at the  the front road, rear mirrors, left/right windows |  
+| <kbd>1</kbd> | Not Looking at the road   | The driver is not looking at the road elements |
 
 #### Special remarks
 :heavy_check_mark: If the driver is continuously looking at the road and small closed eyes events occur (i.e. fast blinks), this small events should be considered as ***looking at the road***
 
 :warning: **There must be a label of this level in all frames**
-
-#### Examples
-TBC
 
 ### Level 2: Driver is talking
 In this level, it is necessary to know whether the driver talking. 
@@ -105,19 +119,19 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 
 #### Labels
 
-| Key / ID       | Label     | Description | Examples |
-| :---:          | :---      | :---------- | :---------- |   
-| <kbd>0</kbd>   | Talking   | The driver is moving his/her lips in an action that clearly corresponds to talking | ![talking_example](docs/distraction-samples/talking.gif) |
+| Key / ID     | Label   | Description | Examples |
+| :---:        | :---    | :---------- | :---------- |   
+| <kbd>0</kbd> | Talking | The driver is moving his/her lips in an action that clearly corresponds to talking | ![talking_example](docs/distraction-samples/talking.gif) |
 
 #### Special remarks
-Put a label only when the driver is talking. 
+:heavy_check_mark: Put a label only when the driver is talking. 
 
 :warning: **If in the current frame the driver is not talking then leave it without label**. To clear a label press <kbd>.</kbd>
 
 #### Examples
-| Key / ID       | Label                      | Examples |
-| :---:          |     :---                   | :---------- |   
-| <kbd>0</kbd>   | Talking                    | ![talking_example](docs/distraction-samples/talking.gif) |
+| Key          | Label     | Examples |
+| :---:        | :---      | :---------- |   
+| <kbd>0</kbd> | Talking   | ![talking_example](docs/distraction-samples/talking.gif) |
 
 ### Level 3: Hands using wheel
 In this level, it is necessary to annotate the driver's involvement of his/her hands in the driving task. This can be confusing, but thinking about the proportion of the interaction of each hand with the steering wheel can be useful.  
@@ -127,12 +141,12 @@ To annotate this level, the **hands camera** is primarily used, although the **b
 
 #### Labels
 
-| Key / ID       | Label               | Description |
-| :---:          |     :---            | :---------- |   
-| <kbd>0</kbd>   | Both                | Both hands participate in the driving task |
-| <kbd>1</kbd>   | Only Right          | Only right hand participates in the driving task |
-| <kbd>2</kbd>   | Only Left           | Only left hand participates in the driving task |
-| <kbd>3</kbd>   | None                | No hand participates in the driving task |
+| Key / ID     | Label      | Description |
+| :---:        |     :---   | :---------- |   
+| <kbd>0</kbd> | Both       | Both hands participate in the driving task |
+| <kbd>1</kbd> | Only Right | Only right hand participates in the driving task |
+| <kbd>2</kbd> | Only Left  | Only left hand participates in the driving task |
+| <kbd>3</kbd> | None       | No hand participates in the driving task |
 
 #### Special remarks
 :heavy_check_mark: If the driver **releases the steering wheel** with one or both hands momentarily but their hands are positioned to perform the driving task, then it should be considered that his/her hand or hands are using the wheel.  
