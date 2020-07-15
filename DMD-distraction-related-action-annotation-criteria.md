@@ -71,7 +71,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         <tr>
             <td><kbd>0</kbd></td>
             <td>Face camera occlusion</td>
-            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" height="100"/></td>
+            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" height="250"/></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -101,10 +101,29 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 
 #### Labels
 
-| Key / ID     | Label                     | Description                            |
-| :---:        | :---                      | :----------------                      |
-| <kbd>0</kbd> | Looking at the road       | :warning: When the driver is looking at the  the front road, rear mirrors, left/right windows |  
-| <kbd>1</kbd> | Not Looking at the road   | The driver is not looking at the road elements |
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Looking at the road</td>
+            <td>&#9888 When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
+            <td> </td>
+        </tr>
+        <tr>
+            <td><kbd>1</kbd></td>
+            <td>Not Looking at the road</td>
+            <td>The driver is not looking at the road elements</td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: If the driver is continuously looking at the road and small closed eyes events occur (i.e. fast blinks), this small events should be considered as ***looking at the road***
