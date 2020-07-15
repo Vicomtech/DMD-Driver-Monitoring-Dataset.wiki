@@ -71,7 +71,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         <tr>
             <td><kbd>0</kbd></td>
             <td>Face camera occlusion</td>
-            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" style="height: 50px;"/></td>
+            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" height="100"/></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
