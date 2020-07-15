@@ -71,7 +71,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
 
 :heavy_check_mark: In this level only one camera can be annotated as occluded. We have seen there is not any case in which there is simultaneous occlusion in two or three video streams. 
 
-    :warning: **If the current frame has no occlusion in any of the cameras then leave it without label**. To clear a label press <kbd>.</kbd>
+:warning: **If the current frame has no occlusion in any of the cameras then leave it without label**. To clear a label press <kbd>.</kbd>
 
 #### Examples
 TBC
@@ -93,7 +93,7 @@ For this, there are two labels:
 #### Special remarks
 :heavy_check_mark: If the driver is continuously looking at the road and small closed eyes events occur (i.e. fast blinks), this small events should be considered as ***looking at the road***
 
-    :warning: **There must be a label of this level in all frames**
+:warning: **There must be a label of this level in all frames**
 
 #### Examples
 TBC
@@ -114,7 +114,7 @@ For this, there is one label:
 #### Special remarks
 Put a label only when the driver is talking. 
 
-    :warning: **If in the current frame the driver is not talking then leave it without label**. To clear a label press <kbd>.</kbd>
+:warning: **If in the current frame the driver is not talking then leave it without label**. To clear a label press <kbd>.</kbd>
 
 #### Examples
 | Key / ID       | Label                      | Examples|
