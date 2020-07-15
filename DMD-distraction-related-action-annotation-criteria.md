@@ -77,13 +77,13 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
-            <td>Stream from body camera is occluded and cannot recognize the action the driver is performing</td>
             <td>Body camera occlusion</td>
+            <td>Stream from body camera is occluded and cannot recognize the action the driver is performing</td>
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
-            <td>Stream from hands camera is occluded and cannot recognize the action the driver is performing</td>
             <td>Hands camera occlusion</td>
+            <td>Stream from hands camera is occluded and cannot recognize the action the driver is performing</td>
         </tr>
     </tbody>
 </table>
