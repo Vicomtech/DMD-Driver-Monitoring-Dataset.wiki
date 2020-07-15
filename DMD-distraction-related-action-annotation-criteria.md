@@ -119,7 +119,7 @@ Put a label only when the driver is talking.
 #### Examples
 | Key / ID       | Label                      | Examples|
 | :---:          |     :---                   | :---------- |   
-| <kbd>0</kbd>   | Talking                    | ![talking_example](docs/distraction-samples/talking.gif) |
+| <kbd>0</kbd>   | Talking                    | ![talking_example](docs/distraction-samples/talking.gif=100x) |
 
 
 
