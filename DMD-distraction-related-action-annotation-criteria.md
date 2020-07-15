@@ -83,7 +83,6 @@ In this level, it is necessary to know whether the driver is putting all his/her
 To annotate this level, the **face camera** is primarily used, although the **body camera** can be useful to decide doubtful cases. 
 
 #### Labels
-For this, there are two labels:
 
 | Key / ID       | Label                      | Description                            |
 | :---:          |     :---                   | :----------------                      |
@@ -105,16 +104,40 @@ In this level, it is necessary to know whether the driver talking.
 To annotate this level, the **face camera** is primarily used, although the **body camera** can be useful to decide doubtful cases. 
 
 #### Labels
-For this, there is one label:
 
-| Key / ID       | Label                      | Description |
-| :---:          |     :---                   | :---------- |   
-| <kbd>0</kbd>   | Talking                    | The driver is moving his/her lips in an action that clearly corresponds to talking |
+| Key / ID       | Label     | Description | Examples |
+| :---:          | :---      | :---------- | :---------- |   
+| <kbd>0</kbd>   | Talking   | The driver is moving his/her lips in an action that clearly corresponds to talking | ![talking_example](docs/distraction-samples/talking.gif) |
 
 #### Special remarks
 Put a label only when the driver is talking. 
 
 :warning: **If in the current frame the driver is not talking then leave it without label**. To clear a label press <kbd>.</kbd>
+
+#### Examples
+| Key / ID       | Label                      | Examples |
+| :---:          |     :---                   | :---------- |   
+| <kbd>0</kbd>   | Talking                    | ![talking_example](docs/distraction-samples/talking.gif) |
+
+### Level 3: Hands using wheel
+In this level, it is necessary to annotate the driver's involvement of his/her hands in the driving task. This can be confusing, but thinking about the proportion of the interaction of each hand with the steering wheel can be useful.  
+
+#### Streams used for annotation
+To annotate this level, the **hands camera** is primarily used, although the **body camera** can be useful to validate the annotation 
+
+#### Labels
+
+| Key / ID       | Label               | Description |
+| :---:          |     :---            | :---------- |   
+| <kbd>0</kbd>   | Both                | Both hands participate in the driving task |
+| <kbd>1</kbd>   | Only Right          | Only right hand participates in the driving task |
+| <kbd>2</kbd>   | Only Left           | Only left hand participates in the driving task |
+| <kbd>3</kbd>   | None                | No hand participates in the driving task |
+
+#### Special remarks
+:heavy_check_mark: If the driver **releases the steering wheel** with one or both hands momentarily but their hands are positioned to perform the driving task, then it should be considered that his/her hand or hands are using the wheel.  
+
+:warning: **There must be a label of this level in all frames**
 
 #### Examples
 | Key / ID       | Label                      | Examples|
