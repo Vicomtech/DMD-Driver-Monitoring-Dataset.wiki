@@ -13,16 +13,6 @@ The distraction-related annotation levels are:
 
 ![Distraction Levels](docs/imgs/distraction_levels.png)
 
-| ID | Level name | # of Labels | Continuos?
-| :---         |     :---:      |     :---:      |          ---: |
-| 0   | Occlusion in cameras   |    3       | No    |
-| 1   | Gaze on Road           |      2     | Yes      |
-| 2   | Driver is Talking   |    1       | No    |
-| 3   | Hands using Wheel      |      4    | Yes      |
-| 4   | Hand on gear   |    1       | No    |
-| 5   | Objects in scene   |    3       | No    |
-| 6   | Driver Actions      |      14    | Yes      |
-
 Depending on the annotation level, some require to have a label for each frame in the video (this is represented with a full cell in the previous table) while the annotation of other levels can have intervals with absence of labels (this is represented with a shorter filled cell in the previous table).
 
 The Annotation Levels that **DON’T need annotations for all frames** are:
