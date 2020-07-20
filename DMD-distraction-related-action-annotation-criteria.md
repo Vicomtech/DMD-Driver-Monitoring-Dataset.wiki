@@ -332,8 +332,8 @@ To annotate this level, the **body camera** is the most useful stream to identif
         <tr>
             <td><kbd>2</kbd></td>
             <td>Phone call (Right)</td>
-            <td>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space. </br></br>
-            <b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending hand the driver is holding the cell phone with).</b>
+            <td><p>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.</p> 
+            <p><b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending hand the driver is holding the cell phone with).</b></p>
             </td>
             <td><img src="docs/distraction-samples/callRight.gif" alt="phone-call-right" width="400"></td>
         </tr>
@@ -346,49 +346,49 @@ To annotate this level, the **body camera** is the most useful stream to identif
         <tr>
             <td><kbd>4</kbd></td>
             <td>Phone call (Left)</td>
-            <td>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space. </br></br>
-            <b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending the hand the driver is holding the cell phone with).</b>
+            <td><p>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.</p>
+            <p><b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending the hand the driver is holding the cell phone with).</b></p>
             </td>
             <td><img src="docs/distraction-samples/callLeft.gif" alt="phone-call-left" width="400"></td>
         </tr>
         <tr>
             <td><kbd>5</kbd></td>
             <td>Radio</td>
-            <td>Starts when the driver’s hand is halfway between the wheel and the radio. Finishes when the driver’s hand is halfway the radio and the wheel.  </br></br>
-            <b>During the whole action the driver should be interacting with the infotainment system.</b>
+            <td><p>Starts when the driver’s hand is halfway between the wheel and the radio. Finishes when the driver’s hand is halfway the radio and the wheel.</p>
+            <p><b>During the whole action the driver should be interacting with the infotainment system.</b></p>
             </td>
             <td><img src="docs/distraction-samples/radio.gif" alt="radio" width="400"></td>
         </tr>
         <tr>
             <td><kbd>6</kbd></td>
             <td>Drinking</td>
-            <td>Starts when the driver has just grabbed the bottle and starts to raise it to his/her head. Finishes, when the driver puts down the bottle and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.  </br></br>
-            <b>If the driver holds the bottle at the wheel level (in the lap) for more than 15 frames, then it should be labeled as unclassified.</b>
+            <td><p>Starts when the driver has just grabbed the bottle and starts to raise it to his/her head. Finishes, when the driver puts down the bottle and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.</p>
+            <p><b>If the driver holds the bottle at the wheel level (in the lap) for more than 15 frames, then it should be labeled as unclassified.</b></p>
             </td>
             <td><img src="docs/distraction-samples/drink.gif" alt="drinking" width="400"></td>
         </tr>
         <tr>
             <td><kbd>7</kbd></td>
             <td>Reach Side</td>
-            <td>Starts when the driver has the intention to turn right and grab/leave something from/to the side (cellphone, bottle or hair comb), and his/her hand is halfway between the wheel and the side space.  Finishes, when the driver turns back on his/her position. </br></br>
-            <b>This action should be before and after the actions that involve interactions with objects.</b>
+            <td><p>Starts when the driver has the intention to turn right and grab/leave something from/to the side (cellphone, bottle or hair comb), and his/her hand is halfway between the wheel and the side space.  Finishes, when the driver turns back on his/her position.</p>
+            <p><b>This action should be before and after the actions that involve interactions with objects.</b></p>
             </td>
             <td><img src="docs/distraction-samples/reachSi.gif" alt="reach-side" width="400"></td>
         </tr>
         <tr>
             <td><kbd>8</kbd></td>
             <td>Hair and Makeup</td>
-            <td>Starts when the driver has just grabbed the hair comb and starts moving the hand towards his/her head. Finishes, when the driver has put down the hair comb and pretends to start the <em>“reach side”</em> action to leave the hair comb aside and his/her hand is halfway the wheel and the side space. </br></br>
-            <b>If the driver holds the hair comb at the wheel level for more than 15 frames, then it should be labeled as unclassified.</b>
+            <td><p>Starts when the driver has just grabbed the hair comb and starts moving the hand towards his/her head. Finishes, when the driver has put down the hair comb and pretends to start the <em>“reach side”</em> action to leave the hair comb aside and his/her hand is halfway the wheel and the side space.</p>
+            <p><b>If the driver holds the hair comb at the wheel level for more than 15 frames, then it should be labeled as unclassified.</b></p>
             </td>
             <td><img src="docs/distraction-samples/hair.gif" alt="hair" width="400"></td>
         </tr>
         <tr>
             <td><kbd>9</kbd></td>
             <td>Talking to passenger</td>
-            <td>Starts when the driver starts turning his/her head to <b>look and talk</b> to the right passenger. Finishes when the driver turns his/her head to look at the road (if the person keeps talking while looking at the road, it should be considered as <em>“Safe Driving”</em>). </br></br>
-            While driving, the driver may move his head and talk to the passenger several times. <b>Each time should be considered a separate action.</b> </br></br>
-            If the driver turns his head, he/she is not talking and the movement lasts less than 15 frames, it should be considered as <em>“Safe Driving”</em>)
+            <td><p>Starts when the driver starts turning his/her head to <b>look and talk</b> to the right passenger. Finishes when the driver turns his/her head to look at the road (if the person keeps talking while looking at the road, it should be considered as <em>“Safe Driving”</em>).</p>
+            <p>While driving, the driver may move his head and talk to the passenger several times. <b>Each time should be considered a separate action.</b></p>
+            <p>If the driver turns his head, he/she is not talking and the movement lasts less than 15 frames, it should be considered as <em>“Safe Driving”</em>)</p>
             </td>
             <td><img src="docs/distraction-samples/talkPass.gif" alt="talking-passenger" width="400"></td>
         </tr>
