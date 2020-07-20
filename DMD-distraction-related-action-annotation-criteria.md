@@ -11,7 +11,9 @@ The defined levels describe temporal actions or events which occur when the driv
 
 The distraction-related annotation levels are:
 
-![Distraction Levels](docs/imgs/distraction_levels.png)
+<centre>
+    <img src="docs/imgs/distraction_levels.png" alt="distraction-levels">
+</centre>
 
 Depending on the annotation level, some require to have a label for each frame in the video (this is represented with a full cell in the previous table) while the annotation of other levels can have intervals with absence of labels (this is represented with a shorter filled cell in the previous table).
 
