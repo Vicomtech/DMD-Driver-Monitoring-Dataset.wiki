@@ -67,7 +67,11 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <td><kbd>0</kbd></td>
             <td>Face occlusion</td>
             <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
-            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="690"></td>
+            <td rowspan=3>
+            <b>Occlusion</b>
+            <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="690">
+            <b>No occlusion</b>
+            <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="690"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -113,13 +117,13 @@ To annotate this level, the **face camera** is primarily used, although the **bo
             <td><kbd>0</kbd></td>
             <td>Looking at the road</td>
             <td>When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
-            <td> </td>
+            <td><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="690"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
             <td>Not Looking at the road</td>
             <td>The driver is not looking at the road elements</td>
-            <td> </td>
+            <td><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="690"></td>
         </tr>
     </tbody>
 </table>
