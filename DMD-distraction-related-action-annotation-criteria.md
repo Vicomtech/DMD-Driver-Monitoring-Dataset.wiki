@@ -69,7 +69,8 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
             <td rowspan=3>
             <b>Occlusion</b>
-            <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="345" height="194"></br></br>
+            <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="345" height="194">
+            </br></br>
             <b>No occlusion</b>
             <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="345" height="194"></td>
         </tr>
@@ -383,7 +384,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>9</kbd></td>
-            <td>Talking to the passenger</td>
+            <td>Talking to passenger</td>
             <td>Starts when the driver starts turning his/her head to <b>look and talk</b> to the right passenger. Finishes when the driver turns his/her head to look at the road (if the person keeps talking while looking at the road, it should be considered as <em>“Safe Driving”</em>). </br></br>
             While driving, the driver may move his head and talk to the passenger several times. <b>Each time should be considered a separate action.</b> </br></br>
             If the driver turns his head, he/she is not talking and the movement lasts less than 15 frames, it should be considered as <em>“Safe Driving”</em>)
