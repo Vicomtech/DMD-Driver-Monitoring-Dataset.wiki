@@ -59,7 +59,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <th>Key</th>
             <th>Label</th>
             <th>Description</th>
-            <th>Examples &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</th>
+            <th>Examples</th>
         </tr>
     </thead>
     <tbody>
