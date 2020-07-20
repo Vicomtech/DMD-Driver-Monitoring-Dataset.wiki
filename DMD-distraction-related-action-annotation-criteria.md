@@ -105,7 +105,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 
 #### Labels
 
-<table class="center">
+<table>
     <thead>
         <tr>
             <th>Key</th>
@@ -118,7 +118,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         <tr>
             <td><kbd>0</kbd></td>
             <td>Looking at the road</td>
-            <td>:warning: When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
+            <td>When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
             <td> </td>
         </tr>
         <tr>
