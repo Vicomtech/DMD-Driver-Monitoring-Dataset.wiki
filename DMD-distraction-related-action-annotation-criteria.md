@@ -68,15 +68,12 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <td>Face occlusion</td>
             <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
             <td rowspan=3>
-            <p align="center">
-            <b>Occlusion</b>
+            <p align="center"><b>Occlusion</b></p>
             <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="345" height="194">
-            </p>
             </br></br>
-            <p align="center">
-            <b>No occlusion</b>
+            <p align="center"><b>No occlusion</b></p>
             <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="345" height="194">
-            </p></td>
+            </td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -122,18 +119,13 @@ To annotate this level, the **face camera** is primarily used, although the **bo
             <td><kbd>0</kbd></td>
             <td>Looking at the road</td>
             <td>When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
-            <td>
-            <p align="center">
-            <img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="345" height="194">
-            </p></td>
+            <td><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="345" height="194"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
             <td>Not Looking at the road</td>
             <td>The driver is not looking at the road elements</td>
-            <td>
-            <p align="center"><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="345" height="194">
-            </p></td>
+            <td><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="345" height="194"></td>
         </tr>
     </tbody>
 </table>
@@ -166,7 +158,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
             <td><kbd>0</kbd></td>
             <td>Talking</td>
             <td>The driver is moving his/her lips in an action that clearly corresponds to talking</td>
-            <td><img src="docs/distraction-samples/talking.gif" alt="Talking" width="690"/></td>
+            <td><img src="docs/distraction-samples/talking.gif" alt="Talking" width="345" height="194"></td>
         </tr>
     </tbody>
 </table>
@@ -199,25 +191,25 @@ To annotate this level, the **hands camera** is primarily used, although the **b
             <td><kbd>0</kbd></td>
             <td>Both</td>
             <td>Both hands participate in the driving task</td>
-            <td><img src="docs/distraction-samples/bothHands.gif" alt="both-hands" width="690"/></td>
+            <td><img src="docs/distraction-samples/bothHands.gif" alt="both-hands" width="345" height="194"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
             <td>Only Right</td>
             <td>Only right hand participates in the driving task</td>
-            <td><img src="docs/distraction-samples/onlyRight.gif" alt="only-right" width="690"/></td>
+            <td><img src="docs/distraction-samples/onlyRight.gif" alt="only-right" width="345" height="194"></td>
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
             <td>Only Left</td>
             <td>Only left hand participates in the driving task</td>
-            <td><img src="docs/distraction-samples/onlyLeft.gif" alt="only-left" width="690"/></td>
+            <td><img src="docs/distraction-samples/onlyLeft.gif" alt="only-left" width="345" height="194"></td>
         </tr>
         <tr>
             <td><kbd>3</kbd></td>
             <td>None</td>
             <td>No hand participates in the driving task</td>
-            <td><img src="docs/distraction-samples/noneHands.gif" alt="none-hands" width="690"/></td>
+            <td><img src="docs/distraction-samples/noneHands.gif" alt="none-hands" width="345" height="194"></td>
         </tr>
     </tbody>
 </table>
