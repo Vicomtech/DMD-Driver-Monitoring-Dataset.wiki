@@ -73,7 +73,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <td><kbd>0</kbd></td>
             <td>Face camera occlusion</td>
             <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
-            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" height="270"/></td>
+            <td rowspan=3><img src="docs/distraction-samples/occlusion.gif" alt="Occlusion" width="690"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -142,7 +142,7 @@ In this level, it is necessary to know whether the driver talking.
 To annotate this level, the **face camera** is primarily used, although the **body camera** can be useful to decide doubtful cases. 
 
 #### Labels
-<table class="center">
+<table>
     <thead>
         <tr>
             <th>Key</th>
@@ -156,7 +156,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
             <td><kbd>0</kbd></td>
             <td>Talking</td>
             <td>The driver is moving his/her lips in an action that clearly corresponds to talking</td>
-            <td><img src="docs/distraction-samples/talking.gif" alt="Talking" width="400"/></td>
+            <td><img src="docs/distraction-samples/talking.gif" alt="Talking" width="690"/></td>
         </tr>
     </tbody>
 </table>
