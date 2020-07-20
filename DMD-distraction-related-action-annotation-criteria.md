@@ -69,8 +69,8 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
             <td rowspan=3>
             <b>Occlusion</b>
-            <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="345" height="194">
-            </br><b>No occlusion</b>
+            <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="345" height="194"></br></br>
+            <b>No occlusion</b>
             <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="345" height="194"></td>
         </tr>
         <tr>
