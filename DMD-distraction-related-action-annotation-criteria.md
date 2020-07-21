@@ -86,8 +86,8 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <td colspan=3>
                 <table border="0">
                     <tr>
-                        <td><p align="center"><b>Occlusion</b></p><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="400px"></td>
-                        <td><p align="center"><b>No Occlusion</b></p><img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="400px"></td>
+                        <td><p align="center"><b>Occlusion</b></p><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="450px"></td>
+                        <td><p align="center"><b>No Occlusion</b></p><img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="450px"></td>
                     </tr>
                 </table>
             </td>
@@ -128,7 +128,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="400px"></td>
+            <td align="center"><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -137,7 +137,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="400px"></td>
+            <td align="center"><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="450px"></td>
         </tr>
     </tbody>
 </table>
