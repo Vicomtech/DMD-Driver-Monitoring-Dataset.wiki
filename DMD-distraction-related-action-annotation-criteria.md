@@ -59,20 +59,13 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <th>Key</th>
             <th>Label</th>
             <th>Description</th>
-            <th>Examples</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td><kbd>0</kbd></td>
             <td>Face occlusion</td>
-            <td>Stream from face camera is occluded and cannot<br>recognize the action the driver is performing</td>
-            <td rowspan=3>
-            <p align="center"><b>Occlusion</b></p>
-            <p align="center"><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="450px"></p>
-            <p align="center"><b>No occlusion</b></p>
-            <p align="center"><img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="450px"></p>
-            </td>
+            <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -83,6 +76,21 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <td><kbd>2</kbd></td>
             <td>Hands occlusion</td>
             <td>Stream from hands camera is occluded and cannot<br>recognize the action the driver is performing</td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td colspan=3>
+                <table>
+                    <tr>
+                        <td><p align="center"><b>Occlusion</b></p><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="450px"></td>
+                        <td><p align="center"><b>No Occlusion</b></p><img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="450px"></td>
+                    </tr>
+                <table>
+            </td>
         </tr>
     </tbody>
 </table>
