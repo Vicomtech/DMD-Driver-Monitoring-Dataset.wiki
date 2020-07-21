@@ -1,7 +1,3 @@
-table {
-    width:100%;
-}
-
 The DMD dataset contains events of different nature: distraction, drowsiness and gaze. On this section, we present the criteria with which the currently available annotations of DMD were annotated. This only includes **Temporal Distraction-related Annotations.** 
 
 
@@ -58,7 +54,7 @@ To annotate this level, all three streams (**face camera, body camera and hands 
 If there is a frame where there is an occlusion in one of the cameras, you should label the frame with one of the following labels:
 
 <p align="center">
-    <table>
+    <table style="width: 100%;">
         <thead>
             <tr>
                 <th>Key</th>
@@ -111,7 +107,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 #### Labels
 
 <p align="center">
-    <table>
+    <table style="width: 100%;">
         <thead>
             <tr>
                 <th>Key</th>
@@ -153,7 +149,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 #### Labels
 
 <p align="center">
-    <table>
+    <table style="width: 100%;">
         <thead>
             <tr>
                 <th>Key</th>
@@ -188,7 +184,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
 
 #### Labels
 <p align="center">
-    <table>
+    <table style="width: 100%;">
         <thead>
             <tr>
                 <th>Key</th>
@@ -241,7 +237,7 @@ To annotate this level, both **hands camera** and **body camera** can be useful.
 
 #### Labels
 <p align="center">
-    <table>
+    <table style="width: 100%;">
         <thead>
             <tr>
                 <th>Key</th>
