@@ -79,14 +79,14 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <tr>
                 <td>Examples</td>
                 <td colspan=3 align="center">
-                  <tr>
+                  <td>
                       <p align="center"><b>Occlusion</b></p>
                       <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="400">
-                  </tr>
-                  <tr>
+                  </td>
+                  <td>
                       <p align="center"><b>No occlusion</b></p>
                       <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="400">
-                  </tr>    
+                  </td>    
                 </td>
             </tr>
         </tbody>
