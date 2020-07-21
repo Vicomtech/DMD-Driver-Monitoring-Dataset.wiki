@@ -69,7 +69,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
-            <td>Body occlusion <span>&nbsp;&nbsp;</span></td>
+            <td>Body occlusion <span>&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
             <td>Stream from body camera is occluded and cannot recognize the action the driver is performing</td>
         </tr>
         <tr>
