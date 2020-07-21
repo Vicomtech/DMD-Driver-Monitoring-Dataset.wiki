@@ -120,13 +120,13 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         <tbody>
             <tr>
                 <td><kbd>0</kbd></td>
-                <td>Looking at<\br>the road</td>
+                <td><p>Looking at</p><p>the road</p></td>
                 <td>When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
                 <td><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="400"></td>
             </tr>
             <tr>
                 <td><kbd>1</kbd></td>
-                <td>Not Looking<\br>at the road</td>
+                <td><p>Not Looking<\p><p>at the road</p></td>
                 <td>The driver is not looking at the road elements</td>
                 <td><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="400"></td>
             </tr>
