@@ -82,11 +82,11 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
                 <table border="0" width="100%" cellpadding="0" cellspacing="0">
                   <td>
                       <p align="center"><b>Occlusion</b></p>
-                      <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="400">
+                      <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="50px">
                   </td>
                   <td>
                       <p align="center"><b>No occlusion</b></p>
-                      <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="400">
+                      <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="50px">
                   </td>  
                 </table>  
                 </td>
@@ -340,7 +340,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
                 <td><kbd>0</kbd></td>
                 <td>Safe Driving</td>
                 <td>When driving without doing any other activities</td>
-                <td><img src="docs/distraction-samples/save.gif" alt="save-driving" width="400"></td>
+                <td><img src="docs/distraction-samples/save.gif" alt="save-driving" width="400px"></td>
             </tr>
             <tr>
                 <td><kbd>1</kbd></td>
@@ -353,7 +353,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
                 <td>Phone call (Right)</td>
                 <td>Starts when the driver has just grabbed the phone and starts to raise it from the <br>wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start <br>the <em>“reach side”</em> action and his/her hand is halfway between the wheel and <br>the side space. <br><b>If the driver holds the phone at the wheel level for more than 15 frames, <br>then it should be labeled as Texting (Left or Right depending hand the <br>driver is holding the cell phone with).</b>
                 </td>
-                <td><img src="docs/distraction-samples/callRight.gif" alt="phone-call-right" width="400"></td>
+                <td><img src="docs/distraction-samples/callRight.gif" alt="phone-call-right" width="400px"></td>
             </tr>
             <tr>
                 <td><kbd>3</kbd></td>
