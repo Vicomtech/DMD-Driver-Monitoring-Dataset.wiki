@@ -272,7 +272,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
 
 #### Labels
 <p align="center">
-    <table>
+    <table style="width: 100%;">
         <thead>
             <tr>
                 <th>Key</th>
@@ -320,7 +320,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
 
 #### Labels
 <p align="center">
-    <table>
+    <table style="width: 100%;">
         <thead>
             <tr>
                 <th>Key</th>
