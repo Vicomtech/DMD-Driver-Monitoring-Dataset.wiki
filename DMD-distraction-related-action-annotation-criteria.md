@@ -54,6 +54,11 @@ To annotate this level, all three streams (**face camera, body camera and hands 
 If there is a frame where there is an occlusion in one of the cameras, you should label the frame with one of the following labels:
 
 <p align="center">
+<div style="background-color=red; width=34px; height=64px">
+<div style="background-color=black; width=19px; height=20px">
+
+</div>
+</div>
     <table style="width:100%">
         <thead>
             <tr>
