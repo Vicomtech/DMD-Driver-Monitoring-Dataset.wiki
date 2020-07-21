@@ -124,7 +124,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         <tr>
             <td><kbd>0</kbd></td>
             <td>Looking at the road</td>
-            <td>When the driver is looking at the  the front road, rear mirrors, left/right windows. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
+            <td>When the driver is looking at the  the front road, rear mirrors, left/right windows.</td>
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
@@ -133,7 +133,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         <tr>
             <td><kbd>1</kbd></td>
             <td>Not Looking at the road</td>
-            <td>The driver is not looking at the road elements. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
+            <td>The driver is not looking at the road elements.</td>
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
