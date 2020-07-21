@@ -53,13 +53,14 @@ To annotate this level, all three streams (**face camera, body camera and hands 
 #### Labels
 If there is a frame where there is an occlusion in one of the cameras, you should label the frame with one of the following labels:
 
+<p align="center">
 <table>
     <thead>
         <tr>
             <th>Key</th>
             <th>Label</th>
             <th>Description</th>
-            <th style="width:600px">Examples</th>
+            <th>Examples</th>
         </tr>
     </thead>
     <tbody>
@@ -87,6 +88,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         </tr>
     </tbody>
 </table>
+</p>
 
 #### Special remarks
 :heavy_check_mark: It is possible there is some ambiguity when defining if there is an occlusion. Specially in the hands camera, since some actions such as talking to the phone, hair and makeup could occlude part of the scene. However, **if is it is possible to certainly recognize the driver actions then it should not be considered as an occlusion**.
@@ -105,6 +107,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 
 #### Labels
 
+<p align="center">
 <table>
     <thead>
         <tr>
@@ -129,6 +132,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         </tr>
     </tbody>
 </table>
+</p>
 
 #### Special remarks
 :heavy_check_mark: If the driver is continuously looking at the road and small closed eyes events occur (i.e. fast blinks), this small events should be considered as ***looking at the road***
@@ -144,6 +148,8 @@ In this level, it is necessary to know whether the driver talking.
 To annotate this level, the **face camera** is primarily used, although the **body camera** can be useful to decide doubtful cases. 
 
 #### Labels
+
+<p align="center">
 <table>
     <thead>
         <tr>
@@ -162,6 +168,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         </tr>
     </tbody>
 </table>
+</p>
 
 #### Special remarks
 :heavy_check_mark: Put a label only when the driver is talking. 
@@ -177,6 +184,7 @@ In this level, it is necessary to annotate the driver's involvement of his/her h
 To annotate this level, the **hands camera** is primarily used, although the **body camera** can be useful to validate the annotation 
 
 #### Labels
+<p align="center">
 <table>
     <thead>
         <tr>
@@ -213,6 +221,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
         </tr>
     </tbody>
 </table>
+</p>
 
 #### Special remarks
 :heavy_check_mark: If the driver **releases the steering wheel** with one or both hands momentarily but their hands are positioned to perform the driving task, then it should be considered that his/her hand or hands are using the wheel.  
@@ -228,6 +237,7 @@ In this level, it is necessary to know whether the driver has his/her hand on th
 To annotate this level, both **hands camera** and **body camera** can be useful. 
 
 #### Labels
+<p align="center">
 <table>
     <thead>
         <tr>
@@ -246,6 +256,7 @@ To annotate this level, both **hands camera** and **body camera** can be useful.
         </tr>
     </tbody>
 </table>
+</p>
 
 #### Special remarks
 :heavy_check_mark: Put the label when de driver is either holding the gear lever or is changing the gear. 
@@ -261,6 +272,7 @@ In this level, we want to know if there is an object visible in the scene (captu
 To annotate this level, all the **three cameras** should be observed carefully  to check the presence of the target objects. 
 
 #### Labels
+<p align="center">
 <table>
     <thead>
         <tr>
@@ -291,6 +303,7 @@ To annotate this level, all the **three cameras** should be observed carefully  
         </tr>
     </tbody>
 </table>
+</p>
 
 #### Special remarks
 :heavy_check_mark: Put any of these labels only when the object is fully or partially visible in any of the three video streams. 
@@ -307,6 +320,7 @@ To annotate this level you may start from previous annotated data. Therefore the
 To annotate this level, the **body camera** is the most useful stream to identify actions. However, the **face cameras** and **hands camera** can support the annotation process.
 
 #### Labels
+<p align="center">
 <table>
     <thead>
         <tr>
@@ -422,6 +436,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
     </tbody>
 </table>
+</p>
 
 #### Special remarks
 :heavy_check_mark: There are pre-annotations for this level, you can overwrite the frame’s label if it is wrong.
