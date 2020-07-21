@@ -125,15 +125,15 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         <tbody>
             <tr>
                 <td><kbd>0</kbd></td>
-                <td><p>Looking at</p><p>the road</p></td>
+                <td>Looking at the road</td>
                 <td>When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
                 <td><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="400"></td>
             </tr>
             <tr>
                 <td><kbd>1</kbd></td>
-                <td><p>Not Looking<\p><p>at the road</p></td>
+                <td>Not Looking at the road</td>
                 <td>The driver is not looking at the road elements</td>
-                <td><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="400"></td>
+                <td><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="400" style="min-width:400px"></td>
             </tr>
         </tbody>
     </table>
@@ -345,14 +345,13 @@ To annotate this level, the **body camera** is the most useful stream to identif
             <tr>
                 <td><kbd>1</kbd></td>
                 <td>Texting (Right)</td>
-                <td>Starts when the driver just grabbed the phone and holds it at the wheel level. Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action) and his/her hand is halfway between the wheel and the side space.</td>
+                <td>Starts when the driver just grabbed the phone and holds it at the wheel level. <br>Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action)<br> and his/her hand is halfway between the wheel and the side space.</td>
                 <td><img src="docs/distraction-samples/textRight.gif" alt="text-right" width="400"></td>
             </tr>
             <tr>
                 <td><kbd>2</kbd></td>
                 <td>Phone call (Right)</td>
-                <td><p>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.</p> 
-                <p><b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending hand the driver is holding the cell phone with).</b></p>
+                <td>Starts when the driver has just grabbed the phone and starts to raise it from the <br>wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start <br>the <em>“reach side”</em> action and his/her hand is halfway between the wheel and <br>the side space. <br><b>If the driver holds the phone at the wheel level for more than 15 frames, <br>then it should be labeled as Texting (Left or Right depending hand the <br>driver is holding the cell phone with).</b>
                 </td>
                 <td><img src="docs/distraction-samples/callRight.gif" alt="phone-call-right" width="400"></td>
             </tr>
