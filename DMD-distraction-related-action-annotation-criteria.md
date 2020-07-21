@@ -79,7 +79,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             <tr cellpadding="0" cellspacing="0">
                 <td>Examples</td>
                 <td colspan=3 align="center" cellpadding="0" cellspacing="0" >
-                <table border="0" width="100%" cellpadding="0" cellspacing="0">
+                <table style="border-spacing: 0; border-collapse: collapse;" border="0" width="100%" cellpadding="0" cellspacing="0">
                   <td>
                       <p align="center"><b>Occlusion</b></p>
                       <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="450px">
