@@ -128,7 +128,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
-            <td><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="450px"></td>
+            <td><img align="center" src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -137,7 +137,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
-            <td><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="450px"></td>
+            <td><img align="center" src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="450px"></td>
         </tr>
     </tbody>
 </table>
