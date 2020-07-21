@@ -54,13 +54,13 @@ To annotate this level, all three streams (**face camera, body camera and hands 
 If there is a frame where there is an occlusion in one of the cameras, you should label the frame with one of the following labels:
 
 <p align="center">
-    <table>
+    <table style="width:100%">
         <thead>
             <tr>
                 <th>Key</th>
                 <th>Label</th>
                 <th>Description</th>
-                <th>Examples</th>
+                <th style="width:60%">Examples</th>
             </tr>
         </thead>
         <tbody>
@@ -68,7 +68,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
                 <td><kbd>0</kbd></td>
                 <td>Face occlusion</td>
                 <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
-                <td rowspan=3>
+                <td rowspan=3 style="padding-left:20px">
                 <p align="center"><b>Occlusion</b></p>
                 <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="400">
                 </br></br>
