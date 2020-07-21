@@ -53,44 +53,37 @@ To annotate this level, all three streams (**face camera, body camera and hands 
 #### Labels
 If there is a frame where there is an occlusion in one of the cameras, you should label the frame with one of the following labels:
 
-<div style="width:34px; height:64px; margin-left:30px;">
-    <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="400">
-    <div style="background-color:black; width:19px; height:20px"> Hola soy el 2
-    </div>
-</div>
-
 <p align="center">
-    <table style="width:100%">
+    <table>
         <thead>
             <tr>
                 <th>Key</th>
-                <th>Label</th>
-                <th>Description</th>
-                <th style="width:60%">Examples</th>
+                <th>0</th>
+                <th>1</th>
+                <th>2</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td><kbd>0</kbd></td>
-                <td>Face occlusion</td>
+                <td>Label</td>
+                <td>Face Occlusion</td>
+                <td>Body Occlusion</td>
+                <td>Hands Occlusion</td>
+            </tr>
+            <tr>
+                <td>Description</td>
                 <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
-                <td rowspan=3 style="padding-left:20px">
+                <td>Stream from body camera is occluded and cannot recognize the action the driver is performing</td>
+                <td>Stream from hands camera is occluded and cannot recognize the action the driver is performing</td>
+            </tr>
+            <tr>
+                <td>Examples</td>
+                <td colspan=3>
                 <p align="center"><b>Occlusion</b></p>
                 <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="400">
-                </br></br>
                 <p align="center"><b>No occlusion</b></p>
                 <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="400">
                 </td>
-            </tr>
-            <tr>
-                <td><kbd>1</kbd></td>
-                <td>Body occlusion</td>
-                <td>Stream from body camera is occluded and cannot recognize the action the driver is performing</td>
-            </tr>
-            <tr>
-                <td><kbd>2</kbd></td>
-                <td>Hands occlusion</td>
-                <td>Stream from hands camera is occluded and cannot recognize the action the driver is performing</td>
             </tr>
         </tbody>
     </table>
