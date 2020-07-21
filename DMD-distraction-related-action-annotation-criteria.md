@@ -80,7 +80,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
                 <td>Examples</td>
                 <td colspan=3 align="center">
                 <table>
-                  <td>
+                  <td cellpadding="10">
                       <p align="center"><b>Occlusion</b></p>
                       <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="400">
                   </td>
