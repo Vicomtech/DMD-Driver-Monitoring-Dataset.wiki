@@ -74,7 +74,7 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
-            <td>Hands occlusion <span>&nbsp;&nbsp;</span></td>
+            <td>Hands occlusion <span>&nbsp;</span></td>
             <td>Stream from hands camera is occluded and cannot recognize the action the driver is performing</td>
         </tr>
         <tr>
