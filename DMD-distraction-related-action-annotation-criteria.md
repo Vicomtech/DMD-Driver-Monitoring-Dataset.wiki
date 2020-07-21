@@ -84,12 +84,6 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         </tr>
         <tr>
             <td colspan=3>
-                <table>
-                    <tr>
-                        <td><p align="center"><b>Occlusion</b></p><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="450px"></td>
-                        <td><p align="center"><b>No Occlusion</b></p><img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="450px"></td>
-                    </tr>
-                <table>
             </td>
         </tr>
     </tbody>
