@@ -58,38 +58,32 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
         <thead>
             <tr>
                 <th>Key</th>
-                <th>0</th>
-                <th>1</th>
-                <th>2</th>
+                <th>Label</th>
+                <th>Description</th>
+                <th>Examples</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td>Label</td>
-                <td>Face Occlusion</td>
-                <td>Body Occlusion</td>
-                <td>Hands Occlusion</td>
+                <td><kbd>0</kbd></td>
+                <td>Face occlusion</td>
+                <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
+                <td rowspan=3>
+                <p align="center"><b>Occlusion</b></p>
+                <p align="center"><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width=200></p>
+                <p align="center"><b>No occlusion</b></p>
+                <p align="center"><img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="200"></p>
+                </td>
             </tr>
             <tr>
-                <td>Description</td>
-                <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
+                <td><kbd>1</kbd></td>
+                <td>Body occlusion</td>
                 <td>Stream from body camera is occluded and cannot recognize the action the driver is performing</td>
-                <td>Stream from hands camera is occluded and cannot recognize the action the driver is performing</td>
             </tr>
-            <tr cellpadding="0" cellspacing="0">
-                <td>Examples</td>
-                <td colspan=3 align="center" cellpadding="0" cellspacing="0" >
-                <table style="border-spacing: 0; border-collapse: collapse;" border="0" width="100%" cellpadding="0" cellspacing="0">
-                  <td>
-                      <p align="center"><b>Occlusion</b></p>
-                      <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="450px">
-                  </td>
-                  <td>
-                      <p align="center"><b>No occlusion</b></p>
-                      <img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="450px">
-                  </td>  
-                </table>  
-                </td>
+            <tr>
+                <td><kbd>2</kbd></td>
+                <td>Hands occlusion</td>
+                <td>Stream from hands camera is occluded and cannot recognize the action the driver is performing</td>
             </tr>
         </tbody>
     </table>
