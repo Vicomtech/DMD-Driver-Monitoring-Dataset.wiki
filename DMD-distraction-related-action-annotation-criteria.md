@@ -78,9 +78,9 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
             </tr>
             <tr>
                 <td>Examples</td>
-                <td colspan=3 align="center">
-                <table>
-                  <td cellpadding="10">
+                <td colspan=3 align="center" cellpadding="0">
+                <table cellpadding="0">
+                  <td>
                       <p align="center"><b>Occlusion</b></p>
                       <img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="400">
                   </td>
