@@ -53,41 +53,39 @@ To annotate this level, all three streams (**face camera, body camera and hands 
 #### Labels
 If there is a frame where there is an occlusion in one of the cameras, you should label the frame with one of the following labels:
 
-<p align="center">
-    <table style="width: 100%;">
-        <thead>
-            <tr>
-                <th>Key</th>
-                <th>Label</th>
-                <th>Description</th>
-                <th>Examples</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><kbd>0</kbd></td>
-                <td>Face occlusion</td>
-                <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
-                <td rowspan=3>
-                <p align="center"><b>Occlusion</b></p>
-                <p align="center"><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="450px"></p>
-                <p align="center"><b>No occlusion</b></p>
-                <p align="center"><img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="450px"></p>
-                </td>
-            </tr>
-            <tr>
-                <td><kbd>1</kbd></td>
-                <td>Body occlusion</td>
-                <td>Stream from body camera is occluded and cannot<br>recognize the action the driver is performing</td>
-            </tr>
-            <tr>
-                <td><kbd>2</kbd></td>
-                <td>Hands occlusion</td>
-                <td>Stream from hands camera is occluded and cannot<br>recognize the action the driver is performing</td>
-            </tr>
-        </tbody>
-    </table>
-</p>
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Face occlusion</td>
+            <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
+            <td rowspan=3>
+            <p align="center"><b>Occlusion</b></p>
+            <p align="center"><img src="docs/distraction-samples/occlusion.gif" alt="occlusion" width="450px"></p>
+            <p align="center"><b>No occlusion</b></p>
+            <p align="center"><img src="docs/distraction-samples/noocc.gif" alt="no-occlusion" width="450px"></p>
+            </td>
+        </tr>
+        <tr>
+            <td><kbd>1</kbd></td>
+            <td>Body occlusion</td>
+            <td>Stream from body camera is occluded and cannot<br>recognize the action the driver is performing</td>
+        </tr>
+        <tr>
+            <td><kbd>2</kbd></td>
+            <td>Hands occlusion</td>
+            <td>Stream from hands camera is occluded and cannot<br>recognize the action the driver is performing</td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: It is possible there is some ambiguity when defining if there is an occlusion. Specially in the hands camera, since some actions such as talking to the phone, hair and makeup could occlude part of the scene. However, **if is it is possible to certainly recognize the driver actions then it should not be considered as an occlusion**.
@@ -106,32 +104,30 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 
 #### Labels
 
-<p align="center">
-    <table style="width: 100%;">
-        <thead>
-            <tr>
-                <th>Key</th>
-                <th>Label</th>
-                <th>Description</th>
-                <th>Examples</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><kbd>0</kbd></td>
-                <td>Looking at<br>the road</td>
-                <td>When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
-                <td><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="450px"></td>
-            </tr>
-            <tr>
-                <td><kbd>1</kbd></td>
-                <td>Not Looking at the road</td>
-                <td>The driver is not looking at the road elements</td>
-                <td><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="450px"></td>
-            </tr>
-        </tbody>
-    </table>
-</p>
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Looking at<br>the road</td>
+            <td>When the driver is looking at the  the front road, rear mirrors, left/right windows</td>
+            <td><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="450px"></td>
+        </tr>
+        <tr>
+            <td><kbd>1</kbd></td>
+            <td>Not Looking at the road</td>
+            <td>The driver is not looking at the road elements</td>
+            <td><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="450px"></td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: If the driver is continuously looking at the road and small closed eyes events occur (i.e. fast blinks), this small events should be considered as ***looking at the road***
@@ -148,26 +144,24 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 
 #### Labels
 
-<p align="center">
-    <table style="width: 100%;">
-        <thead>
-            <tr>
-                <th>Key</th>
-                <th>Label</th>
-                <th>Description</th>
-                <th>Examples</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><kbd>0</kbd></td>
-                <td>Talking</td>
-                <td>The driver is moving his/her lips in an action that clearly corresponds to talking</td>
-                <td><img src="docs/distraction-samples/talking.gif" alt="Talking" width="450px"></td>
-            </tr>
-        </tbody>
-    </table>
-</p>
+<table style="width: 100%;">
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Talking</td>
+            <td>The driver is moving his/her lips in an action that clearly corresponds to talking</td>
+            <td><img src="docs/distraction-samples/talking.gif" alt="Talking" width="450px"></td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: Put a label only when the driver is talking. 
@@ -183,44 +177,42 @@ In this level, it is necessary to annotate the driver's involvement of his/her h
 To annotate this level, the **hands camera** is primarily used, although the **body camera** can be useful to validate the annotation 
 
 #### Labels
-<p align="center">
-    <table style="width: 100%;">
-        <thead>
-            <tr>
-                <th>Key</th>
-                <th>Label</th>
-                <th>Description</th>
-                <th>Examples</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><kbd>0</kbd></td>
-                <td>Both</td>
-                <td>Both hands participate in the driving task</td>
-                <td><img src="docs/distraction-samples/bothHands.gif" alt="both-hands" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>1</kbd></td>
-                <td>Only Right</td>
-                <td>Only right hand participates in the driving task</td>
-                <td><img src="docs/distraction-samples/onlyRight.gif" alt="only-right" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>2</kbd></td>
-                <td>Only Left</td>
-                <td>Only left hand participates in the driving task</td>
-                <td><img src="docs/distraction-samples/onlyLeft.gif" alt="only-left" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>3</kbd></td>
-                <td>None</td>
-                <td>No hand participates in the driving task</td>
-                <td><img src="docs/distraction-samples/noneHands.gif" alt="none-hands" width="400px"></td>
-            </tr>
-        </tbody>
-    </table>
-</p>
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Both</td>
+            <td>Both hands participate in the driving task</td>
+            <td><img src="docs/distraction-samples/bothHands.gif" alt="both-hands" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>1</kbd></td>
+            <td>Only Right</td>
+            <td>Only right hand participates in the driving task</td>
+            <td><img src="docs/distraction-samples/onlyRight.gif" alt="only-right" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>2</kbd></td>
+            <td>Only Left</td>
+            <td>Only left hand participates in the driving task</td>
+            <td><img src="docs/distraction-samples/onlyLeft.gif" alt="only-left" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>3</kbd></td>
+            <td>None</td>
+            <td>No hand participates in the driving task</td>
+            <td><img src="docs/distraction-samples/noneHands.gif" alt="none-hands" width="400px"></td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: If the driver **releases the steering wheel** with one or both hands momentarily but their hands are positioned to perform the driving task, then it should be considered that his/her hand or hands are using the wheel.  
@@ -236,26 +228,24 @@ In this level, it is necessary to know whether the driver has his/her hand on th
 To annotate this level, both **hands camera** and **body camera** can be useful. 
 
 #### Labels
-<p align="center">
-    <table style="width: 100%;">
-        <thead>
-            <tr>
-                <th>Key</th>
-                <th>Label</th>
-                <th>Description</th>
-                <th>Examples</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><kbd>0</kbd></td>
-                <td>Hand on gear</td>
-                <td>The driver has his/her hand on the gear lever.</td>
-                <td><img src="docs/distraction-samples/handOnGear.gif" alt="hand-on-gear" width="400px"></td>
-            </tr>
-        </tbody>
-    </table>
-</p>
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Hand on gear</td>
+            <td>The driver has his/her hand on the gear lever.</td>
+            <td><img src="docs/distraction-samples/handOnGear.gif" alt="hand-on-gear" width="400px"></td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: Put the label when de driver is either holding the gear lever or is changing the gear. 
@@ -271,38 +261,36 @@ In this level, we want to know if there is an object visible in the scene (captu
 To annotate this level, all the **three cameras** should be observed carefully to check the presence of the target objects. 
 
 #### Labels
-<p align="center">
-    <table style="width: 100%;">
-        <thead>
-            <tr>
-                <th>Key</th>
-                <th>Label</th>
-                <th>Description</th>
-                <th>Examples</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><kbd>0</kbd></td>
-                <td>Cellphone</td>
-                <td>A cellphone appears in the scene</td>
-                <td><img src="docs/distraction-samples/cellphone.gif" alt="cellphone" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>1</kbd></td>
-                <td>Hair Comb</td>
-                <td>A hair comb appears in the scene</td>
-                <td><img src="docs/distraction-samples/comb.gif" alt="hair-comb" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>2</kbd></td>
-                <td>Bottle</td>
-                <td>A bottle appears in the scene</td>
-                <td><img src="docs/distraction-samples/bottle.gif" alt="bottle" width="400px"></td>
-            </tr>
-        </tbody>
-    </table>
-</p>
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Cellphone</td>
+            <td>A cellphone appears in the scene</td>
+            <td><img src="docs/distraction-samples/cellphone.gif" alt="cellphone" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>1</kbd></td>
+            <td>Hair Comb</td>
+            <td>A hair comb appears in the scene</td>
+            <td><img src="docs/distraction-samples/comb.gif" alt="hair-comb" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>2</kbd></td>
+            <td>Bottle</td>
+            <td>A bottle appears in the scene</td>
+            <td><img src="docs/distraction-samples/bottle.gif" alt="bottle" width="400px"></td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: Put any of these labels only when the object is fully or partially visible in any of the three video streams. 
@@ -319,122 +307,120 @@ To annotate this level you may start from previous annotated data. Therefore the
 To annotate this level, the **body camera** is the most useful stream to identify actions. However, the **face cameras** and **hands camera** can support the annotation process.
 
 #### Labels
-<p align="center">
-    <table style="width: 100%;">
-        <thead>
-            <tr>
-                <th>Key</th>
-                <th>Label</th>
-                <th>Description</th>
-                <th>Examples</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><kbd>0</kbd></td>
-                <td>Safe Driving</td>
-                <td>When driving without doing any other activities</td>
-                <td><img src="docs/distraction-samples/save.gif" alt="save-driving" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>1</kbd></td>
-                <td>Texting (Right)</td>
-                <td>Starts when the driver just grabbed the phone and holds it at the wheel level. <br>Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action)<br> and his/her hand is halfway between the wheel and the side space.</td>
-                <td><img src="docs/distraction-samples/textRight.gif" alt="text-right" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>2</kbd></td>
-                <td>Phone call (Right)</td>
-                <td>Starts when the driver has just grabbed the phone and starts to raise it from the <br>wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start <br>the <em>“reach side”</em> action and his/her hand is halfway between the wheel and <br>the side space. <br><b>If the driver holds the phone at the wheel level for more than 15 frames, <br>then it should be labeled as Texting (Left or Right depending hand the <br>driver is holding the cell phone with).</b>
-                </td>
-                <td><img src="docs/distraction-samples/callRight.gif" alt="phone-call-right" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>3</kbd></td>
-                <td>Texting (Left)</td>
-                <td>Starts when the driver just grabbed the phone and holds it at the wheel level. Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action) and his/her hand is halfway between the wheel and the side space.</td>
-                <td><img src="docs/distraction-samples/textLeft.gif" alt="text-left" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>4</kbd></td>
-                <td>Phone call (Left)</td>
-                <td><p>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.</p>
-                <p><b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending the hand the driver is holding the cell phone with).</b></p>
-                </td>
-                <td><img src="docs/distraction-samples/callLeft.gif" alt="phone-call-left" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>5</kbd></td>
-                <td>Radio</td>
-                <td><p>Starts when the driver’s hand is halfway between the wheel and the radio. Finishes when the driver’s hand is halfway the radio and the wheel.</p>
-                <p><b>During the whole action the driver should be interacting with the infotainment system.</b></p>
-                </td>
-                <td><img src="docs/distraction-samples/radio.gif" alt="radio" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>6</kbd></td>
-                <td>Drinking</td>
-                <td><p>Starts when the driver has just grabbed the bottle and starts to raise it to his/her head. Finishes, when the driver puts down the bottle and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.</p>
-                <p><b>If the driver holds the bottle at the wheel level (in the lap) for more than 15 frames, then it should be labeled as unclassified.</b></p>
-                </td>
-                <td><img src="docs/distraction-samples/drink.gif" alt="drinking" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>7</kbd></td>
-                <td>Reach Side</td>
-                <td><p>Starts when the driver has the intention to turn right and grab/leave something from/to the side (cellphone, bottle or hair comb), and his/her hand is halfway between the wheel and the side space.  Finishes, when the driver turns back on his/her position.</p>
-                <p><b>This action should be before and after the actions that involve interactions with objects.</b></p>
-                </td>
-                <td><img src="docs/distraction-samples/reachSi.gif" alt="reach-side" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>8</kbd></td>
-                <td>Hair and Makeup</td>
-                <td><p>Starts when the driver has just grabbed the hair comb and starts moving the hand towards his/her head. Finishes, when the driver has put down the hair comb and pretends to start the <em>“reach side”</em> action to leave the hair comb aside and his/her hand is halfway the wheel and the side space.</p>
-                <p><b>If the driver holds the hair comb at the wheel level for more than 15 frames, then it should be labeled as unclassified.</b></p>
-                </td>
-                <td><img src="docs/distraction-samples/hair.gif" alt="hair" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>9</kbd></td>
-                <td>Talking to passenger</td>
-                <td><p>Starts when the driver starts turning his/her head to <b>look and talk</b> to the right passenger. Finishes when the driver turns his/her head to look at the road (if the person keeps talking while looking at the road, it should be considered as <em>“Safe Driving”</em>).</p>
-                <p>While driving, the driver may move his head and talk to the passenger several times. <b>Each time should be considered a separate action.</b></p>
-                <p>If the driver turns his head, he/she is not talking and the movement lasts less than 15 frames, it should be considered as <em>“Safe Driving”</em>)</p>
-                </td>
-                <td><img src="docs/distraction-samples/talkPass.gif" alt="talking-passenger" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>/</kbd></td>
-                <td>Reach Backseat</td>
-                <td>Starts when the driver starts turning his/her body to reach the backseat. Finishes when the driver turns back on his/her normal position.
-                </td>
-                <td><img src="docs/distraction-samples/reachBeh.gif" alt="reach-backseat" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>*</kbd></td>
-                <td>Change Gear</td>
-                <td>Starts when the driver has the intention to change gear and his/her hand is halfway between the wheel and the gear.  Finishes when the driver turns back on his/her position and his/her hand is halfway between the gear and the wheel. In case the driver leaves his/her hand on the gear, the action finishes when the arm movement has stopped. 
-                </td>
-                <td><img src="docs/distraction-samples/changeGear.gif" alt="change-gear" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>-</kbd></td>
-                <td>Stand Still-Waiting</td>
-                <td>Starts when the driver performs none of the above activities, has none hands on the wheel and is quiet or calm. Finishes when the driver starts performing any activity.
-                </td>
-                <td><img src="docs/distraction-samples/still.gif" alt="still" width="400px"></td>
-            </tr>
-            <tr>
-                <td><kbd>+</kbd></td>
-                <td>Unclassified</td>
-                <td>When the driver is performing any other activity that doesn’t correspond to the defined above. (ex. clapping at the beginning, holding an object).
-                </td>
-                <td><img src="docs/distraction-samples/undefined.gif" alt="unclassified" width="400px"></td>
-            </tr>
-        </tbody>
-    </table>
-</p>
+<table>
+    <thead>
+        <tr>
+            <th>Key</th>
+            <th>Label</th>
+            <th>Description</th>
+            <th>Examples</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><kbd>0</kbd></td>
+            <td>Safe Driving</td>
+            <td>When driving without doing any other activities</td>
+            <td><img src="docs/distraction-samples/save.gif" alt="save-driving" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>1</kbd></td>
+            <td>Texting (Right)</td>
+            <td>Starts when the driver just grabbed the phone and holds it at the wheel level. Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action) and his/her hand is halfway between the wheel and the side space.</td>
+            <td><img src="docs/distraction-samples/textRight.gif" alt="text-right" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>2</kbd></td>
+            <td>Phone call (Right)</td>
+            <td>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space. <br><b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending hand the driver is holding the cell phone with).</b>
+            </td>
+            <td><img src="docs/distraction-samples/callRight.gif" alt="phone-call-right" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>3</kbd></td>
+            <td>Texting (Left)</td>
+            <td>Starts when the driver just grabbed the phone and holds it at the wheel level. Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action) and his/her hand is halfway between the wheel and the side space.</td>
+            <td><img src="docs/distraction-samples/textLeft.gif" alt="text-left" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>4</kbd></td>
+            <td>Phone call (Left)</td>
+            <td>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.
+            <br><b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending the hand the driver is holding the cell phone with).</b>
+            </td>
+            <td><img src="docs/distraction-samples/callLeft.gif" alt="phone-call-left" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>5</kbd></td>
+            <td>Radio</td>
+            <td>Starts when the driver’s hand is halfway between the wheel and the radio. Finishes when the driver’s hand is halfway the radio and the wheel.
+            <br><b>During the whole action the driver should be interacting with the infotainment system.</b>
+            </td>
+            <td><img src="docs/distraction-samples/radio.gif" alt="radio" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>6</kbd></td>
+            <td>Drinking</td>
+            <td>Starts when the driver has just grabbed the bottle and starts to raise it to his/her head. Finishes, when the driver puts down the bottle and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.
+            <br><b>If the driver holds the bottle at the wheel level (in the lap) for more than 15 frames, then it should be labeled as unclassified.</b>
+            </td>
+            <td><img src="docs/distraction-samples/drink.gif" alt="drinking" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>7</kbd></td>
+            <td>Reach Side</td>
+            <td>Starts when the driver has the intention to turn right and grab/leave something from/to the side (cellphone, bottle or hair comb), and his/her hand is halfway between the wheel and the side space.  Finishes, when the driver turns back on his/her position.
+            <br><b>This action should be before and after the actions that involve interactions with objects.</b>
+            </td>
+            <td><img src="docs/distraction-samples/reachSi.gif" alt="reach-side" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>8</kbd></td>
+            <td>Hair and Makeup</td>
+            <td>Starts when the driver has just grabbed the hair comb and starts moving the hand towards his/her head. Finishes, when the driver has put down the hair comb and pretends to start the <em>“reach side”</em> action to leave the hair comb aside and his/her hand is halfway the wheel and the side space.
+            <br><b>If the driver holds the hair comb at the wheel level for more than 15 frames, then it should be labeled as unclassified.</b>
+            </td>
+            <td><img src="docs/distraction-samples/hair.gif" alt="hair" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>9</kbd></td>
+            <td>Talking to passenger</td>
+            <td>Starts when the driver starts turning his/her head to <b>look and talk</b> to the right passenger. Finishes when the driver turns his/her head to look at the road (if the person keeps talking while looking at the road, it should be considered as <em>“Safe Driving”</em>).
+            <br>While driving, the driver may move his head and talk to the passenger several times. <b>Each time should be considered a separate action.</b>
+            <br>If the driver turns his head, he/she is not talking and the movement lasts less than 15 frames, it should be considered as <em>“Safe Driving”</em>)
+            </td>
+            <td><img src="docs/distraction-samples/talkPass.gif" alt="talking-passenger" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>/</kbd></td>
+            <td>Reach Backseat</td>
+            <td>Starts when the driver starts turning his/her body to reach the backseat. Finishes when the driver turns back on his/her normal position.
+            </td>
+            <td><img src="docs/distraction-samples/reachBeh.gif" alt="reach-backseat" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>*</kbd></td>
+            <td>Change Gear</td>
+            <td>Starts when the driver has the intention to change gear and his/her hand is halfway between the wheel and the gear.  Finishes when the driver turns back on his/her position and his/her hand is halfway between the gear and the wheel. In case the driver leaves his/her hand on the gear, the action finishes when the arm movement has stopped. 
+            </td>
+            <td><img src="docs/distraction-samples/changeGear.gif" alt="change-gear" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>-</kbd></td>
+            <td>Stand Still-Waiting</td>
+            <td>Starts when the driver performs none of the above activities, has none hands on the wheel and is quiet or calm. Finishes when the driver starts performing any activity.
+            </td>
+            <td><img src="docs/distraction-samples/still.gif" alt="still" width="400px"></td>
+        </tr>
+        <tr>
+            <td><kbd>+</kbd></td>
+            <td>Unclassified</td>
+            <td>When the driver is performing any other activity that doesn’t correspond to the defined above. (ex. clapping at the beginning, holding an object).
+            </td>
+            <td><img src="docs/distraction-samples/undefined.gif" alt="unclassified" width="400px"></td>
+        </tr>
+    </tbody>
+</table>
 
 #### Special remarks
 :heavy_check_mark: There are pre-annotations for this level, you can overwrite the frame’s label if it is wrong.
