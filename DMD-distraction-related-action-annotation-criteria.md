@@ -337,8 +337,12 @@ To annotate this level, all the **three cameras** should be observed carefully t
             <td>A cellphone appears in the scene</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/cellphone-face.gif" alt="cellphone-face" width="250px"> <img src="docs/distraction-samples/cellphone-body.gif" alt="cellphone-body" width="250px"> <img src="docs/distraction-samples/cellphone-hands.gif" alt="cellphone-hands" width="250px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/cellphone-face.gif" alt="cellphone-face" width="250px"> <img src="docs/distraction-samples/cellphone-body.gif" alt="cellphone-body" width="250px"> <img src="docs/distraction-samples/cellphone-hands.gif" alt="cellphone-hands" width="250px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -346,8 +350,12 @@ To annotate this level, all the **three cameras** should be observed carefully t
             <td>A hair comb appears in the scene</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/comb-face.gif" alt="hair-comb-face" width="250px"> <img src="docs/distraction-samples/comb-body.gif" alt="hair-comb-body" width="250px"> <img src="docs/distraction-samples/comb-hands.gif" alt="hair-comb-hands" width="250px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/comb-face.gif" alt="hair-comb-face" width="250px"> <img src="docs/distraction-samples/comb-body.gif" alt="hair-comb-body" width="250px"> <img src="docs/distraction-samples/comb-hands.gif" alt="hair-comb-hands" width="250px"></td>
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
@@ -355,8 +363,12 @@ To annotate this level, all the **three cameras** should be observed carefully t
             <td>A bottle appears in the scene</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/bottle-face.gif" alt="bottle-face" width="250px"> <img src="docs/distraction-samples/bottle-body.gif" alt="bottle-body" width="250px"> <img src="docs/distraction-samples/bottle-hands.gif" alt="bottle-hands" width="250px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/bottle-face.gif" alt="bottle-face" width="250px"> <img src="docs/distraction-samples/bottle-body.gif" alt="bottle-body" width="250px"> <img src="docs/distraction-samples/bottle-hands.gif" alt="bottle-hands" width="250px"></td>
         </tr>
     </tbody>
 </table>
@@ -391,8 +403,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             <td>When driving without doing any other activities</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/save.gif" alt="save-driving" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/save.gif" alt="save-driving" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -400,8 +416,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             <td>Starts when the driver just grabbed the phone and holds it at the wheel level. Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action) and his/her hand is halfway between the wheel and the side space.</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/textRight.gif" alt="text-right" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/textRight.gif" alt="text-right" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
@@ -410,8 +430,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/callRight.gif" alt="phone-call-right" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/callRight.gif" alt="phone-call-right" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>3</kbd></td>
@@ -419,8 +443,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             <td>Starts when the driver just grabbed the phone and holds it at the wheel level. Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action) and his/her hand is halfway between the wheel and the side space.</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/textLeft.gif" alt="text-left" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/textLeft.gif" alt="text-left" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>4</kbd></td>
@@ -430,8 +458,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/callLeft.gif" alt="phone-call-left" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/callLeft.gif" alt="phone-call-left" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>5</kbd></td>
@@ -441,8 +473,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/radio.gif" alt="radio" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/radio.gif" alt="radio" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>6</kbd></td>
@@ -452,8 +488,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/drink.gif" alt="drinking" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/drink.gif" alt="drinking" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>7</kbd></td>
@@ -463,8 +503,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/reachSi.gif" alt="reach-side" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/reachSi.gif" alt="reach-side" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>8</kbd></td>
@@ -474,8 +518,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/hair.gif" alt="hair" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/hair.gif" alt="hair" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>9</kbd></td>
@@ -486,8 +534,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/talkPass.gif" alt="talking-passenger" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/talkPass.gif" alt="talking-passenger" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>/</kbd></td>
@@ -496,8 +548,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/reachBeh.gif" alt="reach-backseat" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/reachBeh.gif" alt="reach-backseat" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>*</kbd></td>
@@ -506,8 +562,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/changeGear.gif" alt="change-gear" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/changeGear.gif" alt="change-gear" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>-</kbd></td>
@@ -516,8 +576,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/still.gif" alt="still" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/still.gif" alt="still" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>+</kbd></td>
@@ -526,8 +590,12 @@ To annotate this level, the **body camera** is the most useful stream to identif
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/undefined.gif" alt="unclassified" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/undefined.gif" alt="unclassified" width="450px"></td>
         </tr>
     </tbody>
 </table>
