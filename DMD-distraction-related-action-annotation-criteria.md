@@ -342,7 +342,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=3><img src="docs/distraction-samples/cellphone-face.gif" alt="cellphone-face" width="250px"> <img src="docs/distraction-samples/cellphone-body.gif" alt="cellphone-body" width="250px"> <img src="docs/distraction-samples/cellphone-hands.gif" alt="cellphone-hands" width="250px"></td>
+            <td align="center" colspan=3><img src="docs/distraction-samples/cellphone-face.gif" alt="cellphone-face" width="300px"> <img src="docs/distraction-samples/cellphone-body.gif" alt="cellphone-body" width="300px"> <img src="docs/distraction-samples/cellphone-hands.gif" alt="cellphone-hands" width="300px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -355,7 +355,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=3><img src="docs/distraction-samples/comb-face.gif" alt="hair-comb-face" width="250px"> <img src="docs/distraction-samples/comb-body.gif" alt="hair-comb-body" width="250px"> <img src="docs/distraction-samples/comb-hands.gif" alt="hair-comb-hands" width="250px"></td>
+            <td align="center" colspan=3><img src="docs/distraction-samples/comb-face.gif" alt="hair-comb-face" width="300px"> <img src="docs/distraction-samples/comb-body.gif" alt="hair-comb-body" width="300px"> <img src="docs/distraction-samples/comb-hands.gif" alt="hair-comb-hands" width="300px"></td>
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
