@@ -355,7 +355,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=3><img src="docs/distraction-samples/comb-face.gif" alt="hair-comb-face" width="260px"> <img src="docs/distraction-samples/comb-body.gif" alt="hair-comb-body" width="260px"> <img src="docs/distraction-samples/comb-hands.gif" alt="hair-comb-hands" width="260px"></td>
+            <td align="center" colspan=3><img src="docs/distraction-samples/comb-face.gif" alt="hair-comb-face" width="280px"> <img src="docs/distraction-samples/comb-body.gif" alt="hair-comb-body" width="280px"> <img src="docs/distraction-samples/comb-hands.gif" alt="hair-comb-hands" width="280px"></td>
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
@@ -368,7 +368,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=3><img src="docs/distraction-samples/bottle-face.gif" alt="bottle-face" width="260px"> <img src="docs/distraction-samples/bottle-body.gif" alt="bottle-body" width="260px"> <img src="docs/distraction-samples/bottle-hands.gif" alt="bottle-hands" width="260px"></td>
+            <td align="center" colspan=3><img src="docs/distraction-samples/bottle-face.gif" alt="bottle-face" width="280px"> <img src="docs/distraction-samples/bottle-body.gif" alt="bottle-body" width="280px"> <img src="docs/distraction-samples/bottle-hands.gif" alt="bottle-hands" width="280px"></td>
         </tr>
     </tbody>
 </table>
