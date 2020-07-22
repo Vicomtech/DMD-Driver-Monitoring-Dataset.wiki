@@ -1,4 +1,4 @@
-Welcome to the DMD (Driver Monitoring Dataset) repository wiki!
+This is the DMD (Driver Monitoring Dataset) repository wiki!
 
 Here you can find information related to the DMD dataset and the available tools to handle the video data and annotations. 
 
@@ -6,7 +6,7 @@ Here you can find information related to the DMD dataset and the available tools
 Information from the dataset and downloading options are available in the official [DMD website](http://dmd.vicomtech.org/)
 
 ## DMD Structure
-The dataset is distributed following a defined file structure. We use this structure in all the different tools used to handle de dataset. For a complete description fo the DMD file struct visit this [page](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-file-struct)
+The dataset is distributed following a defined file structure. We use this structure in all the different tools used to handle de dataset. For a complete description fo the DMD file struct visit this [page](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-file-struct).
 
 ## DMD Distraction Actions Annotation
 A tool to annotate temporal actions ([TaTo](../tree/master/annotation-tool)) was developed to annotate temporal actions in the DMD dataset. 
