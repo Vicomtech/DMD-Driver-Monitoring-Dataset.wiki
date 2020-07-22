@@ -306,7 +306,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/cellphone-face.gif" alt="cellphone-face" width="450px"> <img src="docs/distraction-samples/cellphone-body.gif" alt="cellphone-body" width="450px"> <img src="docs/distraction-samples/cellphone-hands.gif" alt="cellphone-hands" width="450px"></td>
+            <td align="center"><img src="docs/distraction-samples/cellphone-face.gif" alt="cellphone-face" width="250px"> <img src="docs/distraction-samples/cellphone-body.gif" alt="cellphone-body" width="250px"> <img src="docs/distraction-samples/cellphone-hands.gif" alt="cellphone-hands" width="250px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -324,7 +324,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/bottle.gif" alt="bottle" width="450px"></td>
+            <td align="center"><img src="docs/distraction-samples/bottle-body.gif" alt="bottle-body" width="450px"></td>
         </tr>
     </tbody>
 </table>
