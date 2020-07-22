@@ -205,7 +205,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
         <tr>
             <td><kbd>0</kbd></td>
             <td align="center">Both</td>
-            <td>Both hands participate in the driving task. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
+            <td>Both hands participate in the driving task. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
