@@ -205,7 +205,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
         <tr>
             <td><kbd>0</kbd></td>
             <td align="center">Both</td>
-            <td>Both hands participate in the driving task.</td>
+            <td>Both hands participate in the driving task. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
@@ -267,7 +267,7 @@ To annotate this level, both **hands camera** and **body camera** can be useful.
         <tr>
             <td><kbd>0</kbd></td>
             <td align="center">Hand on gear</td>
-            <td>The driver has his/her hand on the gear lever.</td>
+            <td>The driver has his/her hand on the gear lever. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
@@ -306,7 +306,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/cellphone.gif" alt="cellphone" width="450px"></td>
+            <td align="center"><img src="docs/distraction-samples/cellphone-face.gif" alt="cellphone-face" width="450px"> <img src="docs/distraction-samples/cellphone-body.gif" alt="cellphone-body" width="450px"> <img src="docs/distraction-samples/cellphone-hands.gif" alt="cellphone-hands" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
