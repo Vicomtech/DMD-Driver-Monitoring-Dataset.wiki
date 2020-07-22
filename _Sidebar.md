@@ -1,7 +1,7 @@
 # Overview
-[Welcome](Welcome!.md)
+[Welcome](Welcome!)
 
-[File Structure](DMD-file-struct.md)
+[File Structure](DMD-file-struct)
 
 # Annotation Instructions
-[Distraction](DMD-distraction-related-action-annotation-criteria.md)
+[Distraction](DMD-distraction-related-action-annotation-criteria)
