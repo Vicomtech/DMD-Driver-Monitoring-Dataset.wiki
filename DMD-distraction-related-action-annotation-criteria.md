@@ -128,8 +128,12 @@ To annotate this level, the **face camera** is primarily used, although the **bo
             <td>When the driver is looking at the  the front road, rear mirrors, left/right windows.<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/gazeOn.gif" alt="looking-road" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -137,8 +141,12 @@ To annotate this level, the **face camera** is primarily used, although the **bo
             <td>The driver is not looking at the road elements.</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/gazeOff.gif" alt="not-looking-road" width="450px"></td>
         </tr>
     </tbody>
 </table>
@@ -173,8 +181,12 @@ To annotate this level, the **face camera** is primarily used, although the **bo
             <td>The driver is moving his/her lips in an action that clearly corresponds to talking. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/talking.gif" alt="Talking" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/talking.gif" alt="Talking" width="450px"></td>
         </tr>
     </tbody>
 </table>
@@ -208,8 +220,12 @@ To annotate this level, the **hands camera** is primarily used, although the **b
             <td>Both hands participate in the driving task. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/bothHands.gif" alt="both-hands" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/bothHands.gif" alt="both-hands" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -217,8 +233,12 @@ To annotate this level, the **hands camera** is primarily used, although the **b
             <td>Only right hand participates in the driving task.</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/onlyRight.gif" alt="only-right" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/onlyRight.gif" alt="only-right" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
@@ -226,8 +246,12 @@ To annotate this level, the **hands camera** is primarily used, although the **b
             <td>Only left hand participates in the driving task.</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/onlyLeft.gif" alt="only-left" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/onlyLeft.gif" alt="only-left" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>3</kbd></td>
@@ -235,8 +259,12 @@ To annotate this level, the **hands camera** is primarily used, although the **b
             <td>No hand participates in the driving task.</td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/noneHands.gif" alt="none-hands" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/noneHands.gif" alt="none-hands" width="450px"></td>
         </tr>
     </tbody>
 </table>
@@ -270,8 +298,12 @@ To annotate this level, both **hands camera** and **body camera** can be useful.
             <td>The driver has his/her hand on the gear lever. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
-            <td align="center" colspan=2><b>Examples</b></td>
-            <td align="center"><img src="docs/distraction-samples/handOnGear.gif" alt="hand-on-gear" width="450px"></td>
+            <td align="center" colspan=3>
+            <b>Examples</b>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" colspan=3><img src="docs/distraction-samples/handOnGear.gif" alt="hand-on-gear" width="450px"></td>
         </tr>
     </tbody>
 </table>
