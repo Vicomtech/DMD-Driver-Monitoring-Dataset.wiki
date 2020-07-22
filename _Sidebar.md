@@ -1,5 +1,5 @@
 # Overview
-[Welcome](Welcome!)
+[Welcome](Home)
 
 [File Structure](DMD-file-struct)
 
