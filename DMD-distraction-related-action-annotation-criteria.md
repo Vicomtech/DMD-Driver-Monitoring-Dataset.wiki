@@ -170,7 +170,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         <tr>
             <td><kbd>0</kbd></td>
             <td>Talking</td>
-            <td>The driver is moving his/her lips in an action that clearly corresponds to talking. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
+            <td>The driver is moving his/her lips in an action that clearly corresponds to talking. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
             <td align="center" colspan=2><b>Examples</b></td>
