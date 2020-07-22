@@ -4,4 +4,4 @@
 [File Structure](DMD-file-struct)
 
 # Annotation Instructions
-[Distraction](DMD-distraction-related-action-annotation-criteria)
+[Distraction actions](DMD-distraction-related-action-annotation-criteria)
