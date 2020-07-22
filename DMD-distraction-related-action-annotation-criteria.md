@@ -65,17 +65,17 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
     <tbody>
         <tr>
             <td><kbd>0</kbd></td>
-            <td>Face occlusion</td>
+            <td align="center">Face occlusion</td>
             <td>Stream from face camera is occluded and cannot recognize the action the driver is performing</td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
-            <td>Body occlusion</td>
+            <td align="center">Body occlusion</td>
             <td>Stream from body camera is occluded and cannot recognize the action the driver is performing</td>
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
-            <td>Hands occlusion</td>
+            <td align="center">Hands occlusion</td>
             <td>Stream from hands camera is occluded and cannot recognize the action the driver is performing</td>
         </tr>
         <tr>
@@ -124,7 +124,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
     <tbody>
         <tr>
             <td><kbd>0</kbd></td>
-            <td>Looking at the road</td>
+            <td align="center">Looking at the road</td>
             <td>When the driver is looking at the  the front road, rear mirrors, left/right windows.<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
@@ -133,7 +133,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
-            <td>Not Looking at the road</td>
+            <td align="center">Not Looking at the road</td>
             <td>The driver is not looking at the road elements.</td>
         </tr>
         <tr>
@@ -169,7 +169,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
     <tbody>
         <tr>
             <td><kbd>0</kbd></td>
-            <td>Talking</td>
+            <td align="center">Talking</td>
             <td>The driver is moving his/her lips in an action that clearly corresponds to talking. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
@@ -197,14 +197,14 @@ To annotate this level, the **hands camera** is primarily used, although the **b
     <thead>
         <tr>
             <th>Key</th>
-            <th>Label</th>
+            <th><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Label<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
             <th>Description</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td><kbd>0</kbd></td>
-            <td>Both</td>
+            <td align="center">Both</td>
             <td>Both hands participate in the driving task.</td>
         </tr>
         <tr>
@@ -213,7 +213,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
-            <td>Only Right</td>
+            <td align="center">Only Right</td>
             <td>Only right hand participates in the driving task.</td>
         </tr>
         <tr>
@@ -222,7 +222,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
-            <td>Only Left</td>
+            <td align="center">Only Left</td>
             <td>Only left hand participates in the driving task.</td>
         </tr>
         <tr>
@@ -231,7 +231,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
         </tr>
         <tr>
             <td><kbd>3</kbd></td>
-            <td>None</td>
+            <td align="center">None</td>
             <td>No hand participates in the driving task.</td>
         </tr>
         <tr>
@@ -259,14 +259,14 @@ To annotate this level, both **hands camera** and **body camera** can be useful.
     <thead>
         <tr>
             <th>Key</th>
-            <th>Label</th>
+            <th><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Label<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
             <th>Description</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td><kbd>0</kbd></td>
-            <td>Hand on gear</td>
+            <td align="center">Hand on gear</td>
             <td>The driver has his/her hand on the gear lever.</td>
         </tr>
         <tr>
@@ -294,14 +294,14 @@ To annotate this level, all the **three cameras** should be observed carefully t
     <thead>
         <tr>
             <th>Key</th>
-            <th>Label</th>
+            <th><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Label<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
             <th>Description</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td><kbd>0</kbd></td>
-            <td>Cellphone</td>
+            <td align="center">Cellphone</td>
             <td>A cellphone appears in the scene</td>
         </tr>
         <tr>
@@ -310,7 +310,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
-            <td>Hair Comb</td>
+            <td align="center">Hair Comb</td>
             <td>A hair comb appears in the scene</td>
         </tr>
         <tr>
@@ -319,7 +319,7 @@ To annotate this level, all the **three cameras** should be observed carefully t
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
-            <td>Bottle</td>
+            <td align="center">Bottle</td>
             <td>A bottle appears in the scene</td>
         </tr>
         <tr>
@@ -348,14 +348,14 @@ To annotate this level, the **body camera** is the most useful stream to identif
     <thead>
         <tr>
             <th>Key</th>
-            <th>Label</th>
+            <th><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Label<span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
             <th>Description</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td><kbd>0</kbd></td>
-            <td>Safe Driving</td>
+            <td align="center">Safe Driving</td>
             <td>When driving without doing any other activities</td>
         </tr>
         <tr>
@@ -364,7 +364,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
-            <td>Texting (Right)</td>
+            <td align="center">Texting (Right)</td>
             <td>Starts when the driver just grabbed the phone and holds it at the wheel level. Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action) and his/her hand is halfway between the wheel and the side space.</td>
         </tr>
         <tr>
@@ -373,7 +373,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>2</kbd></td>
-            <td>Phone call (Right)</td>
+            <td align="center">Phone call (Right)</td>
             <td>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space. <br><b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending hand the driver is holding the cell phone with).</b>
             </td>
         </tr>
@@ -383,7 +383,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>3</kbd></td>
-            <td>Texting (Left)</td>
+            <td align="center">Texting (Left)</td>
             <td>Starts when the driver just grabbed the phone and holds it at the wheel level. Finishes, when the person pretends to leave the phone aside (start the <em>"reach side"</em> action) and his/her hand is halfway between the wheel and the side space.</td>
         </tr>
         <tr>
@@ -392,7 +392,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>4</kbd></td>
-            <td>Phone call (Left)</td>
+            <td align="center">Phone call (Left)</td>
             <td>Starts when the driver has just grabbed the phone and starts to raise it from the wheel level to his/her head. Finishes, when the person puts down the phone and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.
             <br><b>If the driver holds the phone at the wheel level for more than 15 frames, then it should be labeled as Texting (Left or Right depending the hand the driver is holding the cell phone with).</b>
             </td>
@@ -403,7 +403,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>5</kbd></td>
-            <td>Radio</td>
+            <td align="center">Radio</td>
             <td>Starts when the driver’s hand is halfway between the wheel and the radio. Finishes when the driver’s hand is halfway the radio and the wheel.
             <br><b>During the whole action the driver should be interacting with the infotainment system.</b>
             </td>
@@ -414,7 +414,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>6</kbd></td>
-            <td>Drinking</td>
+            <td align="center">Drinking</td>
             <td>Starts when the driver has just grabbed the bottle and starts to raise it to his/her head. Finishes, when the driver puts down the bottle and pretends to start the <em>“reach side”</em> action and his/her hand is halfway between the wheel and the side space.
             <br><b>If the driver holds the bottle at the wheel level (in the lap) for more than 15 frames, then it should be labeled as unclassified.</b>
             </td>
@@ -425,7 +425,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>7</kbd></td>
-            <td>Reach Side</td>
+            <td align="center">Reach Side</td>
             <td>Starts when the driver has the intention to turn right and grab/leave something from/to the side (cellphone, bottle or hair comb), and his/her hand is halfway between the wheel and the side space.  Finishes, when the driver turns back on his/her position.
             <br><b>This action should be before and after the actions that involve interactions with objects.</b>
             </td>
@@ -436,7 +436,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>8</kbd></td>
-            <td>Hair and Makeup</td>
+            <td align="center">Hair and Makeup</td>
             <td>Starts when the driver has just grabbed the hair comb and starts moving the hand towards his/her head. Finishes, when the driver has put down the hair comb and pretends to start the <em>“reach side”</em> action to leave the hair comb aside and his/her hand is halfway the wheel and the side space.
             <br><b>If the driver holds the hair comb at the wheel level for more than 15 frames, then it should be labeled as unclassified.</b>
             </td>
@@ -447,7 +447,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>9</kbd></td>
-            <td>Talking to passenger</td>
+            <td align="center">Talking to passenger</td>
             <td>Starts when the driver starts turning his/her head to <b>look and talk</b> to the right passenger. Finishes when the driver turns his/her head to look at the road (if the person keeps talking while looking at the road, it should be considered as <em>“Safe Driving”</em>).
             <br>While driving, the driver may move his head and talk to the passenger several times. <b>Each time should be considered a separate action.</b>
             <br>If the driver turns his head, he/she is not talking and the movement lasts less than 15 frames, it should be considered as <em>“Safe Driving”</em>)
@@ -459,7 +459,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>/</kbd></td>
-            <td>Reach Backseat</td>
+            <td align="center">Reach Backseat</td>
             <td>Starts when the driver starts turning his/her body to reach the backseat. Finishes when the driver turns back on his/her normal position.
             </td>
         </tr>
@@ -469,7 +469,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>*</kbd></td>
-            <td>Change Gear</td>
+            <td align="center">Change Gear</td>
             <td>Starts when the driver has the intention to change gear and his/her hand is halfway between the wheel and the gear.  Finishes when the driver turns back on his/her position and his/her hand is halfway between the gear and the wheel. In case the driver leaves his/her hand on the gear, the action finishes when the arm movement has stopped. 
             </td>
         </tr>
@@ -479,7 +479,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>-</kbd></td>
-            <td>Stand Still-Waiting</td>
+            <td align="center">Stand Still-Waiting</td>
             <td>Starts when the driver performs none of the above activities, has none hands on the wheel and is quiet or calm. Finishes when the driver starts performing any activity.
             </td>
         </tr>
@@ -489,7 +489,7 @@ To annotate this level, the **body camera** is the most useful stream to identif
         </tr>
         <tr>
             <td><kbd>+</kbd></td>
-            <td>Unclassified</td>
+            <td align="center">Unclassified</td>
             <td>When the driver is performing any other activity that doesn’t correspond to the defined above. (ex. clapping at the beginning, holding an object).
             </td>
         </tr>
