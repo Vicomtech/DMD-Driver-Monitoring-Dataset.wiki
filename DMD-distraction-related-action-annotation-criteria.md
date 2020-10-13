@@ -2,7 +2,7 @@ The DMD dataset contains events of different nature: distraction, drowsiness and
 
 
 ## DMD video streams
-The DMD dataset is composed of synchronized video streams from 3 different cameras. Each camera was placed to capture the activity of certain regions of the vehicle's cabin. In particular, they focus on parts of the driver. Namely, there is a stream which capture the body activity, one for the face and head and other to capture the hands activity. Therefore we name these streams as body, face and hands camera, respectively. 
+The DMD dataset is composed of synchronized video streams from 3 different cameras. Each camera was placed to capture the activity of certain regions of the vehicle's cabin. In particular, they focus on parts of the driver. Namely, there is a stream which captures the body activity, one for the face and head and other to capture the hand's activity. Therefore we name these streams as body, face and hands camera, respectively. 
 
 To annotate the recording sessions we created a mosaic video which synchronously merges the body, face and hands camera streams. This mosaic video should be passed to the [temporal annotation tool (TaTo)](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/tree/master/annotation-tool) to start annotating the sequence or correct a previously annotated session.  
 
@@ -15,7 +15,7 @@ The distraction-related annotation levels are:
     <img src="docs/imgs/distraction_levels.png" alt="distraction-levels">
 </p>
 
-Depending on the annotation level, some require to have a label for each frame in the video (this is represented with a full cell in the previous table) while the annotation of other levels can have intervals with absence of labels (this is represented with a shorter filled cell in the previous table).
+Depending on the annotation level, some require to have a label for each frame in the video (this is represented with a full cell in the previous table) while the annotation of other levels can have intervals with an absence of labels (this is represented with a shorter filled cell in the previous table).
 
 The Annotation Levels that **DON’T need annotations for all frames** are:
 - 0: Occlusion in cameras
@@ -31,7 +31,7 @@ The Annotation Levels that **MUST have annotations for all frames** are:
 ## Apply automatic annotation interpolation :warning:
 Some levels can contain labels which share similar characteristics with labels from other levels, although they are not the same from a semantic point of view. For instance, *Drinking* from level **Driver actions** normally require the driver to have the right hand occupied by the bottle, so during this action the **Hands using Wheel** level may be annotated as *Only Left Hand*. The TaTo tool was developed to include these rules when annotating **distraction-related actions** . Therefore, speeding up the whole annotation process.
 
-This interpolation is domain specific and depends on the semantic characteristics of the labels. For the distraction-related levels defined in the DMD dataset, annotating the level **Driver actions** is the starting point since then the implemented rules are applied to the rest of level. 
+This interpolation is domain-specific and depends on the semantic characteristics of the labels. For the distraction-related levels defined in the DMD dataset, annotating the level **Driver actions** is the starting point since then the implemented rules are applied to the rest of the level. 
 
 Applying automatic annotation interpolation is an *optional operation* which could help speed up the annotation process. However, be aware that this option could **overwrite previous manual annotations** so here we explain how to proceed to successfully apply this function.
 
@@ -97,9 +97,9 @@ If there is a frame where there is an occlusion in one of the cameras, you shoul
 </table>
 
 #### Special remarks
-:heavy_check_mark: It is possible there is some ambiguity when defining if there is an occlusion. Specially in the hands camera, since some actions such as talking to the phone, hair and makeup could occlude part of the scene. However, **if is it is possible to certainly recognize the driver actions then it should not be considered as an occlusion**.
+:heavy_check_mark: It is possible there is some ambiguity when defining if there is an occlusion. Especially in the hands camera, since some actions such as talking to the phone, hair and makeup could occlude part of the scene. However, **if is it is possible to certainly recognize the driver actions then it should not be considered as an occlusion**.
 
-:heavy_check_mark: In this level only one camera can be annotated as occluded. We have seen there is not any case in which there is simultaneous occlusion in two or three video streams. 
+:heavy_check_mark: In this level, only one camera can be annotated as occluded. We have seen there is not any case in which there is a simultaneous occlusion in two or three video streams. 
 
 :warning: **If the current frame has no occlusion in any of the cameras then leave it without label**. To clear a label press <kbd>.</kbd>
 
@@ -152,7 +152,7 @@ To annotate this level, the **face camera** is primarily used, although the **bo
 </table>
 
 #### Special remarks
-:heavy_check_mark: If the driver is continuously looking at the road and small closed eyes events occur (i.e. fast blinks), this small events should be considered as ***looking at the road***
+:heavy_check_mark: If the driver is continuously looking at the road and small closed eyes events occur (i.e. fast blinks), these small events should be considered as ***looking at the road***
 
 :warning: **There must be a label of this level in all frames**
 
@@ -309,7 +309,7 @@ To annotate this level, both **hands camera** and **body camera** can be useful.
 </table>
 
 #### Special remarks
-:heavy_check_mark: Put the label when de driver is either holding the gear lever or is changing the gear. 
+:heavy_check_mark: Put the label when the driver is either holding the gear lever or is changing the gear. 
 
 :warning: **If the driver is not doing any of these actions then leave the frame without annotation**. To clear a label press <kbd>.</kbd>
 
@@ -381,8 +381,8 @@ To annotate this level, all the **three cameras** should be observed carefully t
 ---
 
 ### Level 6: Driver Actions
-In this level, we want to know which of the listed activities the driver is doing. There are 13 defined activities with instructed characteristics. An additional label *"unclassified"* is also available to annotate any other activity the driver might be doing but doesn't correspond to the previous defined actions. 
-To annotate this level you may start from previous annotated data. Therefore the goal is to correct any mistakes in previous annotations.  
+In this level, we want to know which of the listed activities the driver is doing. There are 13 defined activities with instructed characteristics. An additional label *"unclassified"* is also available to annotate any other activity the driver might be doing but doesn't correspond to the previously defined actions. 
+To annotate this level you may start from previously annotated data. Therefore the goal is to correct any mistakes in previous annotations.  
 
 #### Streams used for annotation
 To annotate this level, the **body camera** is the most useful stream to identify actions. However, the **face cameras** and **hands camera** can support the annotation process.
