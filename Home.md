@@ -8,6 +8,9 @@ Information from the dataset and downloading options are available in the offici
 ## DMD Structure
 The dataset is distributed following a defined file structure. We use this structure in all the different tools used to handle de dataset. For a complete description fo the DMD file struct visit this [page](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-file-struct).
 
+## DMD Depth Material
+On this [page](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-Depth-Material) you can learn how to export depth data from the DMD. Also, apply a color map to the images so you can better visualize them.
+
 ## DMD Distraction Actions Annotation
 A tool to annotate temporal actions ([TaTo](../tree/master/annotation-tool)) was developed to annotate temporal actions in the DMD dataset. 
 
