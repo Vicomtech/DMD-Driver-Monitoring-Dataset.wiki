@@ -52,3 +52,4 @@ Since a depth image is actually distance data, it is not something to be visuali
 cv_depth_img = cv2.applyColorMap(cv2.convertScaleAbs(depth_data, alpha=0.25), cv2.COLORMAP_JET)
 ```
 For depth images, most examples show an alpha of 0.03, but 0.25 seems to work better for DMD :) This is an example:
+![](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/blob/master/docs/imgs/colorized_depth.png)
