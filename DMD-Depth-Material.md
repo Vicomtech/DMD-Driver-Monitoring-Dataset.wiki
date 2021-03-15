@@ -38,7 +38,7 @@ Must be TIFF format since it supports gray16le pixel format.
 Videos are trimmed from a start time to an end time, this is how FFMPEG works. Since we only have frame intervals as numbers, this number is divided by the frame rate to get time. This is done in depthFrameIntervalToVideo().
 
 ### How to properly read depth images
-As mentioned before, these depth images are in 16UC1 format. To load an image with OpenCV, you must set the read function to load it as they are with the -1 flag.
+As mentioned before, these depth images are in 16UC1 format. To load an image with OpenCV, you must set the read function to load it as they are, with the -1 flag.
 
 ```python
 depth_data = cv2.imread("depth_%06i.tif", -1)
@@ -51,4 +51,4 @@ Since a depth image is actually distance data, it is not something to be visuali
 ```python
 cv_depth_img = cv2.applyColorMap(cv2.convertScaleAbs(depth_data, alpha=0.25), cv2.COLORMAP_JET)
 ```
-For depth images, most examples show an alpha of 0.03, but 0.25 seems to work better for DMD :)
+For depth images, most examples show an alpha of 0.03, but 0.25 seems to work better for DMD :) This is an example:
