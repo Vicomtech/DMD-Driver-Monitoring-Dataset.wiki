@@ -28,7 +28,7 @@ To export depth with DEx you should follow these steps:
 1. Go to your destination path and the data should be inside "dmd-depth" folder following the same basic [DMD structure](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-file-struct).
 
 ### What DEx is doing
-All happens in [accessDMDAnn.py](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/blob/master/exploreMaterial-tool/accessDMDAnn.py)
+All happens in [accessDMDAnn.py](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/blob/master/exploreMaterial-tool/accessDMDAnn.py).
 To access depth video data, we have included the [ffmpeg-python](https://github.com/kkroening/ffmpeg-python) library.
 #### Images
 For images, an array containing all of the frames from the depth video is obtained, this is done in getDepthVideoArray(). Then, the desired frame is taken from this array and saved as a .tif image with OpenCV, as done in depthFrameIntervalToImages().
