@@ -14,6 +14,10 @@ On this [page](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/D
 ## DMD Annotation
 A tool to annotate temporal actions ([TaTo](../tree/master/annotation-tool)) was developed to annotate temporal actions in the DMD dataset. 
 
+The DMD annotations are in [ASAM OpenLabel](https://www.asam.net/project-detail/asam-openlabel-v100/) description format; format based on a JSON Schema. To create annotations, the VCD (Video content description) library was used. It can include descriptions of actions, objects, relationships, events, all in one file. This library is compatible with the standard ASAM OpenLabel labelling format. More information about VCD can be found [here](https://vcd.vicomtech.org/). 
+
+The DMD will have one file per dimension (distraction, drowsiness, gaze and hands). In the case of doing the annotation in another format, they must be temporal annotations, meaning they are time intervals or can be derived into time intervals. This way, a converter to OpenLabel can be built after the annotation process finishes.
+
 To perform the temporal action annotation of the DMD we have defined an annotation criteria which has to be followed by all annotators in order to guarantee the production of consistent annotations.  
 
 Check the documents for more details:
