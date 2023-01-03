@@ -224,7 +224,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=3><img src="docs/drowsiness-samples/bothHands.gif" alt="both-hands" width="450px"></td>
+            <td align="center" colspan=3><img src="docs/drowsiness-samples/yawith.gif" alt="Yawning-with-hand" width="450px"></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
@@ -237,7 +237,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=3><img src="docs/drowsiness-samples/onlyRight.gif" alt="only-right" width="450px"></td>
+            <td align="center" colspan=3><img src="docs/drowsiness-samples/yawhitou.gif" alt="Yawning-without-hand" width="450px"></td>
         </tr>
     </tbody>
 </table>
