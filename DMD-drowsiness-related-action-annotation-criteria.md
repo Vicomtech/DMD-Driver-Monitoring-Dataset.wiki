@@ -237,7 +237,7 @@ To annotate this level, the **hands camera** is primarily used, although the **b
             </td>
         </tr>
         <tr>
-            <td align="center" colspan=3><img src="docs/drowsiness-samples/yawhitou.gif" alt="Yawning-without-hand" width="450px"></td>
+            <td align="center" colspan=3><img src="docs/drowsiness-samples/yawithou.gif" alt="Yawning-without-hand" width="450px"></td>
         </tr>
     </tbody>
 </table>
