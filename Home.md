@@ -11,9 +11,13 @@ The dataset is distributed following a defined file structure. We use this struc
 ## DMD Depth Material
 On this [page](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-Depth-Material) you can learn how to export depth data from the DMD. Also, apply a color map to the images so you can better visualize them.
 
-## DMD Distraction Actions Annotation
+## DMD Annotation
 A tool to annotate temporal actions ([TaTo](../tree/master/annotation-tool)) was developed to annotate temporal actions in the DMD dataset. 
 
 To perform the temporal action annotation of the DMD we have defined an annotation criteria which has to be followed by all annotators in order to guarantee the production of consistent annotations.  
 
-Check the [DMD Distraction-related actions criteria](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-distraction-related-action-annotation-criteria) for more details.
+Check the documents for more details:
+
+- Distraction: [DMD Distraction-related actions criteria](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-distraction-related-action-annotation-criteria)
+
+- Drowiness: [DMD Drowsiness-related actions criteria](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-drowsiness-related-action-annotation-criteria)

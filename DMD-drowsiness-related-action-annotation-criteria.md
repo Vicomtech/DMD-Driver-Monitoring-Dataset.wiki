@@ -7,7 +7,7 @@ The DMD dataset is composed of synchronized video streams from 3 different camer
 To annotate the recording sessions we created a mosaic video which synchronously merges the body, face and hands camera streams. This mosaic video should be passed to the [temporal annotation tool (TaTo)](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/tree/master/annotation-tool) to start annotating the sequence or correct a previously annotated session.  
 
 ## Annotation Levels
-The defined levels describe temporal actions or events which occur when the driver is performing some distraction-related actions. To annotate temporal actions, we defined 4 levels of annotations. Basically, there are 4 types of annotations that can simultaneously be present and describe one frame. Each level of annotation has its own set of labels. Within each level, the labels are **mutually exclusive**, meaning that, for each level a maximum of one label is allowed. 
+The defined levels describe temporal actions or events which occur when the driver is performing some drowsiness-related actions. To annotate temporal actions, we defined 4 levels of annotations. Basically, there are 4 types of annotations that can simultaneously be present and describe one frame. Each level of annotation has its own set of labels. Within each level, the labels are **mutually exclusive**, meaning that, for each level a maximum of one label is allowed. 
 
 The drowsiness-related annotation levels are:
 
@@ -15,7 +15,7 @@ The drowsiness-related annotation levels are:
     <img src="docs/imgs/drowsiness_levels.png" alt="drowsiness-levels">
 </p>
 
-Depending on the annotation level, some require to have a label for each frame in the video, this is represented with a full cell in the above table (Level 1), while the annotations that can have intervals with the absence of labels are represented with a shorter filled cell (Level 0, 1  and 2).
+Depending on the annotation level, some require to have a label for each frame in the video, this is represented with a full cell in the above table (Level 1), while the annotations that can have intervals with the absence of labels are represented with a shorter filled cell (Level 0, 2  and 3).
 
 ## Annotation instructions
 The following sections describe the criteria to be taken when annotating drowsiness-related actions in the DMD dataset. 
@@ -201,7 +201,7 @@ To annotate this level, the **face camera** is primarily used.
 In this level, it is required to know whether the driver is yawning, discriminating if she/he is doing it while covering the mouth with one hand or not.
 
 #### Streams used for annotation
-To annotate this level, the **hands camera** is primarily used, although the **body camera** can be useful to validate the annotation 
+To annotate this level, the **face camera** is primarily used, although the **body camera** can be useful to validate the annotation 
 
 #### Labels
 <table>
