@@ -21,3 +21,7 @@ Check the documents for more details:
 - Distraction: [DMD Distraction-related actions criteria](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-distraction-related-action-annotation-criteria)
 
 - Drowiness: [DMD Drowsiness-related actions criteria](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-drowsiness-related-action-annotation-criteria)
+
+- Gaze: [DMD Gaze-related actions criteria](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-gaze-related-action-annotation-criteria)
+
+- Hands: [DMD Hands-related actions criteria](https://github.com/Vicomtech/DMD-Driver-Monitoring-Dataset/wiki/DMD-hands-related-action-annotation-criteria)
