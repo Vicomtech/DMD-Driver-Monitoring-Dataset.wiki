@@ -1,4 +1,4 @@
-The DMD dataset contains events of different nature: distraction, drowsiness and gaze. On this section, we present the criteria with which the currently available annotations of DMD were annotated. This only includes **Temporal Distraction-related Annotations.** 
+The DMD dataset contains events of different nature: distraction, drowsiness, hands and gaze. On this section, we present the criteria with which the currently available annotations of DMD were annotated. This only includes **Temporal Distraction-related Annotations.** 
 
 
 ## DMD video streams
