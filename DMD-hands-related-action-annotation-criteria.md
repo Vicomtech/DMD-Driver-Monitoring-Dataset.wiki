@@ -104,7 +104,7 @@ To annotate this level, the **hands camera** is primarily used.
         <tr>
             <td><kbd>0</kbd></td>
             <td align="center">Both</td>
-            <td>None of the hands are on the wheel. They are both not touching the wheel. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
+            <td>Both of the hands are on the wheel. They are both touching the wheel. <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td>
         </tr>
         <tr>
             <td><kbd>1</kbd></td>
